@@ -1,3 +1,6 @@
+> **RC1 archive | v0.5.0-rc.1**
+> This guide records RC1 release preparation. For RC2, see [Getting Started](getting-started.md), [package verification](packages.md) and [release notes](../RELEASE-NOTES.md).
+
 # Release candidate readiness and installation
 
 **[v0.5.0-rc.1 is available as a public Release Candidate](https://github.com/hyp36rmax/project-ot/releases/tag/v0.5.0-rc.1).** Solo, Local VS and LAN VS have extensive physical development acceptance. The published ROM-free ZIP and matching corrected runtime source have verified identities. The final corrected RC full physical cycle was not repeated; selected recovery/hardware checks and the separate Experience licensing review remain open. Publication does not establish full compliance clearance.

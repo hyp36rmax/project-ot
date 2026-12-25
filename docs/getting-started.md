@@ -1,21 +1,60 @@
-# Getting started with PROJECT OT on Windows
+# Install and play
 
-PROJECT OT brings the original SEGA NAOMI *Virtual-On: Oratorio Tangram M.S.B.S. Ver. 5.66* experience to a Windows x64 PC. Use a compatible gamepad or arcade Twin-Sticks. Minimum CPU, GPU, memory and storage requirements have not been published.
+[Overview](../README.md) · [Multiplayer setup](multiplayer.md)
 
 ## Microsoft prerequisites
 
-The current package requires [Microsoft .NET 10 Runtime x64](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) and [Visual C++ Redistributable x64](https://aka.ms/vc14/vc_redist.x64.exe). Choose **.NET Runtime → Windows → x64**; the current native application does not require the .NET Desktop Runtime or SDK. The checked Visual C++ baseline is v14 14.51.36247.0 or later. Follow the final package's prerequisite list if it changes.
+| Component | Requirement |
+|---|---|
+| Operating system | Windows x64 with current graphics and media components |
+| Graphics | DirectX 11 compatible GPU and driver |
+| [.NET Runtime x64](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) | Microsoft.NETCore.App 10.0.15 or a later compatible 10.0 servicing patch |
+| [Visual C++ Redistributable x64](https://aka.ms/vc14/vc_redist.x64.exe) | v14, minimum 14.51.36247.0 |
 
-## Download, set up and play
+The launcher uses the installed .NET runtime. You can run the packaged build without the SDK.
 
-The current public Release Candidate is `v0.5.0-rc.1`. Solo, Local VS and LAN VS have accepted physical development testing; the complete physical cycle was not repeated on the final corrected RC. See [validation history](validation-history.md), [Known Issues](known-issues.md) and [Runtime Source & Licensing](../README.md#runtime-source--licensing) for remaining hardware/recovery and licensing limits.
+## Set up a clean installation
 
-1. Download the package from the [v0.5.0-rc.1 release](https://github.com/hyp36rmax/project-ot/releases/tag/v0.5.0-rc.1) and follow its extraction instructions.
-2. Put your compatible, legally obtained `vonot.zip` and `naomi.zip` in the root `data/` directory beside `ProjectOT.exe`. No game or firmware is supplied. Do not put archives in either runtime directory; this candidate does not require separate `jvs13551.zip` or `mie.zip` files.
-3. Launch `ProjectOT.exe`.
-4. Open **Settings** to [claim and test your controller](controllers.md), choose [Display](display.md) and review [Audio](audio.md).
-5. Choose [Solo](solo.md), **Multiplayer → Local VS**, or **Multiplayer → Link Play → LAN VS**.
+1. Compare the archive hash with [the package checksums](packages.md).
+2. Extract `ProjectOT-v0.8.0-rc.2-Windows-x64.zip` to a folder you can write to. Keep the folder structure intact.
+3. Place your compatible game and BIOS archives beside the existing configuration folder as shown below.
+4. Start `ProjectOT.exe`. The launcher prepares local resources from the game archive. Keep the generated files on that installation.
+5. Hold Start to claim your controller, release it and follow the confirmation prompt. Check the controller profile before playing. [Controller guide](controllers.md)
+6. Choose Solo, Local VS or LAN VS from the title screen. Set the display layout before starting Local VS.
 
-Use the mode guide to end the session, then return to Title and confirm **Exit**. Keep previous installations and saves separate until upgrade instructions are available.
+```text
+ProjectOT.exe
+build-manifest.json
+data/
+    config/
+    vonot.zip
+    naomi.zip
+runtime/
+    LAN/
+    Solo-Local/
+```
 
-No game or firmware downloads are supplied. For startup errors, see [Troubleshooting](troubleshooting.md); use [package layout and rollback](release-guide.md#package-layout-and-rollback) for this candidate.
+This is a partial folder listing. Keep the other extracted files too.
+
+## Moving from another build
+
+Close the game on both stations. Back up your settings, cabinet saves and `VMU Saves` before moving anything. Use a fresh extraction. Avoid mixing older executables, configuration manifests or runtime DLLs with RC2. To transfer just a card, import a copy of its current image in the new installation and assign it to a player.
+
+## Troubleshooting
+
+| Symptom | Next step |
+|---|---|
+| Missing runtime message | Check the x64 runtime versions above. Run `dotnet --list-runtimes` to check installed .NET runtimes. |
+| Missing game or firmware | Check the ZIP names and make sure the files are directly inside `data`. |
+| Arena preparation fails | Verify the game archive and folder permissions. Back up and move only the reported conflicting files from `data/research` or `data/private`, then retry. |
+| Runtime identity mismatch | Extract the matching package into an empty folder and keep its runtime and manifest together. |
+| Unrecognized cabinet EEPROM | Preserve the file and back up the profile. Try a clean installation before restoring any cabinet state. |
+
+To prepare the local arena files without opening the menu, run this in PowerShell from the installation folder.
+
+```powershell
+$p = Start-Process -FilePath .\ProjectOT.exe -ArgumentList '--prepare-local-data' -Wait -PassThru
+$p.ExitCode
+```
+
+Exit code 0 indicates success.

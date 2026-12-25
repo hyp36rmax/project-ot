@@ -1,21 +1,30 @@
 # Credits and acknowledgments
 
-## The original Virtual-On arcade game
+## Original Virtual-On arcade game
 
-SEGA and the original creators of *Virtual-On: Oratorio Tangram M.S.B.S. Ver. 5.66* created the game this project seeks to preserve. The original game, artwork, characters, sound and related intellectual property remain with their respective owners.
+Thank you to SEGA and everyone who brought *Virtual-On: Oratorio Tangram M.S.B.S. Ver. 5.66* to arcades. Original game content, artwork, characters, sound and related intellectual property remain with their respective owners.
 
-PROJECT OT: Virtual On Experience is an unofficial fan project. It is not affiliated with or endorsed by SEGA.
+PROJECT OT: Virtual On Experience, an unofficial fan project, has no affiliation with or endorsement from SEGA.
 
-## Flycast and the runtime foundation
+## Flycast and Runtime development
 
-[Flycast](https://github.com/flyinghead/flycast), maintained by flyinghead and its contributors, supplies the emulator foundation. Its source also acknowledges the [reicast](https://github.com/skmp/reicast-emulator) foundation and other contributors.
+[Flycast](https://github.com/flyinghead/flycast) provides a Runtime foundation for PROJECT OT. Thanks to flyinghead, Flycast contributors and everyone whose work on [reicast](https://github.com/skmp/reicast-emulator) helped make Flycast possible.
 
-[Flycast Lean VOOT](https://github.com/hyp36rmax/flycast-lean-voot) maintains the runtime source, modifications and engineering documentation for this project. The [corrected RC source delivery](https://github.com/hyp36rmax/flycast-lean-voot/releases/tag/source-v0.5.0-rc.1-corrected) contains both matching runtime variants, dependencies, build materials, notices and hosted protocol documentation. Anonymous recipient access and checksums are verified; see [Runtime Source & Licensing](README.md#runtime-source--licensing).
+[Flycast Lean VOOT](https://github.com/hyp36rmax/flycast-lean-voot) maintains Runtime source, modifications and engineering documentation for PROJECT OT.
+
+- **RC2 · v0.8.0-rc.2**: See [package verification and native source](docs/packages.md) for both Runtime variants, archive names and SHA-256 checksums.
+- **RC1 · v0.5.0-rc.1**: [Corrected native source](https://github.com/hyp36rmax/flycast-lean-voot/releases/tag/source-v0.5.0-rc.1-corrected) includes both matching Runtime variants, dependencies, build materials, notices and hosted protocol documentation. Anonymous access and checksum verification apply to this RC1 delivery.
+
+[Runtime Source & Licensing](README.md#runtime-source--licensing)
 
 ## Other software and contributors
 
-The development work uses open-source libraries and platform facilities whose own notices remain applicable. Native-runtime dependency source and notices are included in the public source delivery. The Experience source-scope and installation obligations, and its proposed recipient terms, remain under review; this page does not establish full compliance clearance or serve as a complete third-party bill of materials.
+PROJECT OT uses open-source libraries and platform components. Their notices still apply. Public source delivery includes native Runtime dependency source and notices.
 
-Community testing and prior controller/display research have informed the project. Individual research credits will be added when the maintainer has verified the contribution and approved its attribution. No names or unverified research claims have been supplied as placeholders.
+Experience source scope, installation obligations and proposed recipient terms remain under review. This page neither confirms full compliance nor provides a complete third-party bill of materials.
 
-See [legal and distribution notes](LEGAL.md) and the [release guide](docs/release-guide.md).
+## Virtual-On community
+
+Thank you to everyone who tested Twin-Sticks and custom adapters, shared display setups and played matches across two PCs. Your reports helped shape controller support, split-screen layouts and LAN VS.
+
+See [legal and distribution notes](LEGAL.md) and [RC1 release guide](docs/release-guide.md).

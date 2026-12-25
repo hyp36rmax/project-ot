@@ -5,118 +5,36 @@
 # PROJECT OT
 ### Virtual On Experience
 
-**The original Virtual-On: Oratorio Tangram M.S.B.S. Ver. 5.66 arcade experience, brought to modern Windows PCs.**
+**Original Virtual-On: Oratorio Tangram M.S.B.S. Ver. 5.66 arcade gameplay on modern Windows PCs.**
 
-PROJECT OT preserves the original SEGA NAOMI gameplay while bringing modern controller support, expanded displays, linked multiplayer and an improved player experience to Windows.
+PROJECT OT pairs original SEGA NAOMI gameplay with modern controllers, expanded display options and linked multiplayer.
 
 Built around the original arcade release, the goal is to make *Oratorio Tangram* more accessible without changing what made it special.
 
-## Release candidate status
+## Release Candidate 2 · `v0.8.0-rc.2` · Windows x64
 
-`v0.5.0-rc.1` is available as a [public Release Candidate](https://github.com/hyp36rmax/project-ot/releases/tag/v0.5.0-rc.1). Matching corrected runtime source is also public.
+[Release notes and performance results](RELEASE-NOTES.md) · [RC2 setup](#installation) · [Package versions and checksums](docs/packages.md)
 
-Core Solo, linked Local VS and cross-PC LAN VS gameplay were extensively physically validated during development: **38/38 consolidated gameplay UAT PASS**, four recorded physical endurance sessions exceeding 60 minutes, and controller/display acceptance within the tested configurations.
-
-The exact final corrected RC did not undergo an additional complete physical UAT cycle. Selected recovery and hardware edge cases remain open, separately from the Experience source-scope and installation review. See [validation history](docs/validation-history.md), [release readiness](docs/release-guide.md) and [known issues](docs/known-issues.md).
-
-[Full RC release notes](RELEASE-NOTES-v0.5.0-rc.1.md) describe the published candidate and remaining qualification and licensing limits.
-
-## Features
-
-### Original Arcade Experience
-
-Experience authentic NAOMI 5.66 gameplay, preserving the original movement, weapons, combat mechanics and linked competition.
-
-### Modern Gamepads & Arcade Twin-Sticks
-
-Play with modern dual analog gamepads or compatible arcade Twin-Stick hardware.
-
-**Controller layouts and profiles**
-
-| Gamepads | Arcade Twin-Sticks |
+| RC2 highlights | What you can do |
 |---|---|
-| Xbox controllers | HORI Twin Stick EX |
-| PlayStation controllers via compatible XInput | Tanita Twin-Stick |
-| Other compatible dual analog XInput gamepads | Custom Brook / XInput Twin-Sticks |
-| | Dreamcast Twin-Sticks via Raphnet |
-| | Saturn Twin-Sticks via Raphnet |
+| Controllers | Use modern pads, arcade Twin-Sticks or original SEGA hardware with Reflex Adapt and Raphnet. |
+| Local VS | Play side by side, stacked or across two displays. |
+| LAN VS | Bring your own VMU, player name and display settings. Check ping during combat. |
+| VMU | Load custom VRs in Solo, Local VS, LAN VS and Training. |
+| Training | Record either player across six shared slots and practice cancel timing. |
+| Command Guide | Look up VR-specific moves, cancels and advanced techniques. |
+| Secret arenas | Play four additional stages in Training, Local VS and LAN VS. |
 
-Mix compatible controllers in Local VS. One player can use a gamepad while the other uses Twin-Sticks, or both can use their preferred setup.
+![Local VS with both players fighting side by side](assets/rc2/local-vertical-combat.jpg)
 
-Controller assignment, button mapping, analog calibration and input testing are managed directly within PROJECT OT.
-
-Physically tested configurations include Xbox dual-analog Solo, Xbox P1 / HORI Twin-Stick EX P2 Local VS, and Tanita Twin-Stick P1 / HORI Twin-Stick EX P2 Local VS. The table lists available layouts and profiles, not certification of every PlayStation, Brook, Raphnet, controller or adapter revision. Check the guide for the accepted scope and remaining recovery cases.
-
-[Controller Setup](docs/controllers.md)
-
-### Local VS: One PC, Two Players
-
-Bring the original linked cabinet competition to a single Windows PC.
-
-**Single Display**
-
-Both players share one monitor, with independent gameplay views and controllers.
-
-**Dual Display VS**
-
-Each player receives a dedicated physical display, with independent controls, game views and supported display configurations.
-
-Play together on one ultrawide monitor or recreate the original two cabinet experience with separate screens.
-
-[Local VS Guide](docs/local-vs.md)
-
-### Arcade Cabinet Mode
-
-Bring the original twin-cabinet arcade experience to modern PC hardware.
-
-Arcade Cabinet Mode supports two persistent NAOMI cabinet environments, each with its own gameplay presentation and independent player controls.
-
-Designed for dedicated arcade setups, it brings the authentic linked-cabinet experience together under PROJECT OT, extending beyond standard Local VS.
-
-### LAN VS: Local Network Multiplayer
-
-Connect PROJECT OT stations across your local network.
-
-The Match Board lets players discover available stations, challenge opponents, accept matches and confirm readiness. Direct Connect provides an alternative when automatic discovery is unavailable.
-
-LAN VS was physically validated through multiple completed cross-PC matches, Ethernet and Wi-Fi gameplay, extended sessions, and automatic station discovery across seven different PC setups.
-
-An intermittent NETWORK ERROR / 0xB002 and selected reconnect/recovery scenarios remain under investigation. Wired Ethernet is recommended.
-
-Seven describes discovery setups used across development, not simultaneous players or every test on every setup. Discovery can still vary with Windows, adapters and router settings.
-
-[LAN VS Guide](docs/lan-vs.md)
-
-### Modern Displays
-
-Enjoy the original arcade presentation or expand the horizontal field of view with Hor+ rendering.
-
-| Aspect Ratio | Presentation |
-|---|---|
-| 4:3 | Original Arcade |
-| 16:9 | Widescreen |
-| 21:9 | Ultrawide |
-| 32:9 | Super Ultrawide |
-
-Rendering quality includes Original 480p, Performance 720p, High 1080p, Ultra 1440p and 4K 2160p.
-
-Our dedicated runtime introduces improvements to rendering, projection and object visibility, allowing the original game world to expand horizontally rather than stretching the original 4:3 picture.
-
-Original 4:3 and Hor+ 16:9 presentation were physically accepted, with Single Display and Dual Display VS, independent player monitor placement and borderless/fullscreen testing. Selected final-RC first-frame, high-resolution HITFX and monitor-recovery checks remain distinct.
-
-[Display Settings](docs/display.md)
-
-### Unified Experience
-
-PROJECT OT brings the original NAOMI 5.66 arcade game to modern Windows PCs through our dedicated runtime and Experience framework.
-
-Controller configuration, display settings, audio controls, Solo, Local VS and LAN VS are brought together in one application, preserving the original gameplay while improving how players experience it.
+<!-- VIDEO SLOT: Christmas showcase -->
+<!-- VIDEO SLOT: Attract mode -->
 
 ## Getting Started
 
 ### Requirements
 
-A Windows x64 PC, compatible gamepad or Twin-Sticks, and your legally obtained *Virtual-On: Oratorio Tangram M.S.B.S. Ver. 5.66* game and required SEGA NAOMI firmware.
+Windows x64 PC, compatible gamepad or Twin-Sticks, and your legally obtained *Virtual-On: Oratorio Tangram M.S.B.S. Ver. 5.66* game and SEGA NAOMI firmware.
 
 ### Microsoft Prerequisites
 
@@ -125,115 +43,340 @@ A Windows x64 PC, compatible gamepad or Twin-Sticks, and your legally obtained *
 | Microsoft .NET 10 Runtime x64 | [Microsoft .NET 10](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) |
 | Microsoft Visual C++ Redistributable x64 | [Microsoft VC++ Runtime](https://aka.ms/vc14/vc_redist.x64.exe) |
 
-The current candidate uses external .NET 10 Runtime x64 and Visual C++ v14 x64. The native Experience does not require the .NET SDK or Desktop Runtime. See [installation and prerequisites](docs/getting-started.md#microsoft-prerequisites) for the checked baseline.
+[Check installation prerequisites](docs/getting-started.md#microsoft-prerequisites).
 
-### Pick Up & Play
+### Installation
 
-1. Download PROJECT OT from the [v0.5.0-rc.1 release](https://github.com/hyp36rmax/project-ot/releases/tag/v0.5.0-rc.1).
-2. Extract the complete ZIP into a new folder and follow its instructions.
-3. Put your legally obtained compatible `vonot.zip` and `naomi.zip` in the root `data/` folder.
-4. Launch `ProjectOT.exe`.
-5. Follow the on-screen controller claim instructions, check settings and choose your game mode.
+1. Download PROJECT OT RC2 from [GitHub Releases](https://github.com/hyp36rmax/project-ot/releases).
+2. Extract into a new writable folder. Keep your earlier installation until you’ve checked saves and settings.
+3. Place your compatible `vonot.zip` and `naomi.zip` in `data/`. Leave both compressed.
+4. Launch `ProjectOT.exe`. First launch prepares arena resources locally.
+5. Hold Start, release and tap again when prompted. Claim each controller separately for Local VS.
 
-[Pick Up & Play Guide](docs/getting-started.md)
+[Pick Up & Play Guide](docs/getting-started.md) · [Native source and checksums](docs/packages.md)
+
+## Features
+
+### Original Arcade Experience
+
+Play NAOMI 5.66 with original movement, weapons, combat mechanics and linked competition.
+
+### Unified Experience
+
+A dedicated runtime and Experience framework bring original NAOMI 5.66 gameplay to Windows.
+
+Configure controllers, displays and audio in one place. Launch Solo, Local VS or LAN VS from one application.
+
+### Solo
+
+Claim a controller at startup, pick your Virtuaroid (VR) and take on CPU opponents.
+
+![Solo combat](assets/rc2/solo-combat.jpg)
+
+<!-- VIDEO SLOT: Solo -->
+
+### Controllers · Reflex Adapt, Raphnet and Arcade Twin-Sticks
+
+Still playing with Saturn or Dreamcast Twin-Sticks? RC2 adds dedicated Reflex Adapt profiles for both, plus Dreamcast, Saturn and Saturn 3D pads.
+
+In **Controllers**, choose Game Pad or Twin-Stick for each player. Mix controllers or use two matching sets.
+
+Assign controllers, map buttons, calibrate analog sticks and test inputs directly in PROJECT OT.
+
+#### SEGA controllers with USB adapters
+
+| Original hardware | Reflex Adapt | Raphnet |
+|---|---|---|
+| Saturn Twin-Stick | Reflex Adapt Saturn Twin-Stick | Raphnet Saturn Twin-Stick |
+| Dreamcast Twin-Stick | Reflex Adapt Dreamcast Twin-Stick | Raphnet Dreamcast Twin-Stick |
+| Saturn Control Pad | Reflex Adapt Saturn Pad | Raphnet Saturn Gamepad / 3D Pad |
+| Saturn 3D Control Pad | Reflex Adapt 3D Pad | Raphnet Saturn Gamepad / 3D Pad |
+| Dreamcast Controller | Reflex Adapt Dreamcast | Raphnet Dreamcast |
+
+Raphnet uses one profile for both Saturn pads. Reflex Adapt gives each pad its own layout. Use XInput mode for Reflex Adapt Twin-Sticks.
+
+**Dreamcast pad tip** — Reflex Adapt uses D-pad movement and analog turning. Raphnet uses analog movement and D-pad left/right for turning.
+
+#### Modern gamepads and arcade hardware
+
+| Profile | How it plays |
+|---|---|
+| Game Pad (Twin-Stick) | Use both analog sticks like arcade levers. |
+| Game Pad (Traditional) | For D-pad movement, assign ↑ ↓ ← → to Move Up, Down, Left and Right. Bind up to two inputs per action. |
+| HORI EX Twin-Stick | Tap Back or Start for Special. Hold A with your left lever during intros for Quick Message. |
+| TANITA Twin-Stick | Tap Square or Start for Special. Hold Select with your left lever during intros for Quick Message. |
+| Custom / Brook / PCB Twin-Stick | Check right-lever directions on boards using face buttons. |
+
+Xbox and compatible XInput gamepads work with both Game Pad layouts. For PlayStation controllers, use a compatible XInput setup.
+
+Hardware testing covered all supported controllers across multiple configurations. Use **Test Controls** to check your setup before a match.
+
+[Controller setup and shortcuts](docs/controllers.md)
+
+### Local VS: One PC, Two Players
+
+Play linked cabinet matches on one Windows PC.
+
+**Single display** — Play side by side or stack P1 above P2. Each player gets independent controls and a separate view.
+
+![Local VS with P1 above P2](assets/rc2/local-stacked-combat.jpg)
+
+<!-- VIDEO SLOT: Local VS -->
+
+**Dual Display VS** — Give each player a dedicated monitor with independent display settings. Face two screens toward each other for head-to-head play.
+
+Share an ultrawide screen or use separate monitors to recreate a two-cabinet arcade setup.
+
+[Local VS Guide](docs/local-vs.md)
+
+### Arcade Cabinet Mode
+
+Build a dedicated twin-cabinet setup with modern PC hardware.
+
+Arcade Cabinet Mode keeps two persistent NAOMI cabinet environments, each with independent controls and a separate display.
+
+Run both cabinets from one PROJECT OT installation.
+
+### LAN VS: Local Network Multiplayer
+
+Match Board lets players discover available stations, challenge opponents, accept matches and confirm readiness. Use Direct Connect if automatic discovery fails.
+
+**Wired Ethernet recommended for competitive play.** Wi-Fi supported. Connection quality depends on your network hardware, adapter drivers and wireless conditions. Use matching RC2 builds on both PCs.
+
+Each PC uses its own Player 1 name and VMU, regardless of who hosts. Press F6 during a match to change aspect ratio. Under Display, switch Player Name and Network Ping on or off independently. Both default to Off. Ping shows round-trip time in milliseconds when available.
+
+![LAN VS on Space Carrier with player name and ping](assets/rc2/lan-space-carrier-p1.jpg)
+
+<!-- VIDEO SLOT: LAN VS with ping -->
+
+[LAN VS Guide](docs/lan-vs.md)
+
+### Modern Displays
+
+Keep original arcade framing or use Hor+ for a wider horizontal field of view.
+
+| Aspect Ratio | Presentation |
+|---|---|
+| 4:3 | Original Arcade |
+| 16:9 | Widescreen |
+| 21:9 | Ultrawide |
+| 32:9 | Super Ultrawide |
+
+Choose Original 480p, Performance 720p, High 1080p, Ultra 1440p or 4K 2160p.
+
+PROJECT OT adjusts rendering, projection and object visibility so Hor+ shows more scenery without stretching a 4:3 picture.
+
+Vert+ shows more above and below your VR in supported layouts.
+
+| Network · player names | Display · gameplay overlays |
+|---|---|
+| ![RC2 player identity and station settings](assets/rc2/network.png) | ![RC2 display layout, player name and ping options](assets/rc2/display.png) |
+
+[Display Settings](docs/display.md)
+
+### VMU Saves and Custom Virtuaroids
+
+**Bring your VMU into every mode.** Load custom Virtuaroids, colors and emblems in Solo, Local VS, LAN VS and Training.
+
+| Mode | VMU assignment |
+|---|---|
+| Solo | Player 1 |
+| Local VS | Separate cards for P1 and P2, including dual displays |
+| LAN VS | Each PC uses its own Player 1 card, regardless of cabinet role |
+| 1P Training | Player 1 |
+| 2P Training | Separate cards for P1 and P2 |
+
+Open **Settings → Gameplay → Refresh VMU Library** and assign your cards before starting a session. At character select, choose **CUSTOM LOAD**, then pick your VR in **Customize Data Select**. Press **F9** to cycle VMU views or hide them.
+
+[VMU setup and importing saves](docs/multiplayer.md)
+
+![Both custom VMU emblems in two-player Training](assets/rc2/2p-training-vmu-large.jpg)
+
+### 1P and 2P Training
+
+Want to punish a dash attack? Record it, loop it and practice your counter. Record a second attack with your opponent’s controller, then switch to Random and react to either attack.
+
+![1P Training with input history, rhythm and frame meters](assets/rc2/training-osd.jpg)
+
+| Training tool | What to look for |
+|---|---|
+| Input History | Directions, button presses and releases |
+| Input Rhythm | Frames between inputs |
+| Frame Data | Startup, Active and Recovery counts |
+| Frame Meter | Color-coded phases across a move |
+| Cancel Meter | When a follow-up can interrupt recovery |
+
+Press F4 to cycle overlays through Off. In 2P Training, each player gets independent readouts.
+
+![Separate P1 and P2 training readouts during combat](assets/rc2/2p-training-osd.jpg)
+
+<!-- VIDEO SLOT: 2P Training recording and playback -->
+
+Pause and open **Training → Record & Playback**. Choose P1 or P2 and one of six shared slots. Once plays a single take, Loop repeats it and Random mixes takes from one player. Your other controller stays live. Stop playback to regain control. Round resets or leaving Training can clear recordings.
+
+### Command Guide
+
+Open **VR Moves** for special moves and cancels unique to your Virtuaroid. **Basic Moves** and **Advanced Techniques** cover shared mechanics. **Glossary** explains weapon abbreviations and directional arrows.
+
+| VR Moves | Advanced Techniques |
+|---|---|
+| ![Temjin special moves and cancels](assets/rc2/guide-vr-moves.png) | ![Command Guide technique breakdown](assets/rc2/guide-advanced-techniques.png) |
+
+### Secret Virtuaroids
+
+For Solo and Local VS, set **Settings → Gameplay → Unlock Hidden Characters** to **On** before starting a session. At character select, hold both Turbos through confirmation.
+
+| Virtuaroid | Highlight | Hold | Confirm |
+|---|---|---|---|
+| AJIM | Random | Left Turbo + Right Turbo | Press Left Weapon |
+| Prototype Temjin | Temjin | Left Turbo + Right Turbo | Press a weapon button |
+| Prototype Raiden | Raiden | Left Turbo + Right Turbo | Press a weapon button |
+
+Release both Turbos before confirming to select standard Temjin or Raiden. In Training, choose AJIM or either prototype directly as your opponent.
+
+![Prototype Temjin at Distorted Shrine](assets/rc2/prototype-temjin.png)
+
+### Secret Arenas
+
+In **Training**, select an arena by name. In **Local VS or LAN VS**, highlight a stage, hold Left or Right Turbo as shown below and press Start once.
+
+| Arena | Highlight | Hold | Press |
+|---|---|---|---|
+| Distorted Shrine | Random | Left Turbo | Start |
+| Tangram Zero Orbit | Random | Right Turbo | Start |
+| Space Carrier | Floating Carrier | Left Turbo | Start |
+| Training Grid | Floating Carrier | Right Turbo | Start |
+
+Tangram Zero Orbit has no ground or arena obstacles. Training Grid has a bounded floor. [Training and arena guide](docs/training-and-arenas.md)
+
+| Distorted Shrine | Tangram Zero Orbit |
+|---|---|
+| ![AJIM in Distorted Shrine](assets/rc2/ajim-distorted-shrine.jpg) | ![Combat in zero gravity](assets/rc2/tangram-zero-orbit.jpg) |
+| **Space Carrier** | **Training Grid** |
+| ![Prototype Raiden on Space Carrier](assets/rc2/space-carrier-prototype-raiden.jpg) | ![Training Grid combat](assets/rc2/training-grid.jpg) |
+
+### Local VS Input Timing and Frame Pacing
+
+Short pre-RC2 combat tests showed a **2.20 ms (21%)** drop in software input time. P1 and P2 medians averaged **8.39 ms**, down from **10.59 ms**. A separate renderer test showed **33% shorter P95 frame intervals**.
+
+![Local VS software timing comparison. Median input time fell from 10.59 to 8.39 ms and P95 frame interval from 28.55 to 19.20 ms.](assets/rc2/local-vs-timing.png)
+
+Tests used synthetic inputs and different input paths. Results cover software timing only, excluding physical button-to-screen latency. [Compare runtimes and review test conditions](RELEASE-NOTES.md#what-changed-during-combat).
 
 ## Screenshots & Gameplay
 
-User-supplied captures of the Project OT Experience. Screenshots illustrate the interface and captured gameplay; they do not establish additional hardware acceptance or sustained LAN reliability.
+Player-supplied RC1 screenshots show menus and gameplay. Refer to validation records for hardware coverage and LAN endurance results.
 
 ![Project OT Title menu with Solo, Multiplayer, Settings and Exit](assets/screenshots/title-menu.png)
 
-**Title Menu** — the Project OT entry point.
+**Title Menu** — PROJECT OT startup screen.
 
 ![Local VS combat with independent player views stacked on one display](assets/screenshots/local-vs.png)
 
-**Local VS** — linked two-player gameplay, with P1 above P2 in this capture.
+**Local VS** — linked two-player gameplay with P1 above P2.
 
 ![Multiplayer menu with Local VS, Link Play and Back](assets/screenshots/multiplayer.png)
 
-**Multiplayer** — navigation to local and linked play. Internet NETPLAY VS remains unavailable.
+**Multiplayer** — choose local or linked play. No internet NETPLAY VS.
 
-See the [player guides](docs/README.md) for Settings, Link Play and Match Board captures.
+See [player guides](docs/README.md) for Settings, Link Play and Match Board captures.
 
 ## Frequently Asked Questions
 
-### What is PROJECT OT?
+### What does PROJECT OT do?
 
-An unofficial fan created Windows experience for the original SEGA NAOMI release of *Virtual-On: Oratorio Tangram M.S.B.S. Ver. 5.66*.
+PROJECT OT lets you play *Virtual-On: Oratorio Tangram M.S.B.S. Ver. 5.66* on Windows using original SEGA NAOMI software.
 
-### Is PROJECT OT a remake?
+### Does PROJECT OT remake Virtual-On?
 
-No. PROJECT OT runs the original NAOMI arcade software through our dedicated runtime while improving the surrounding player experience.
+No. PROJECT OT runs original NAOMI arcade software through a dedicated runtime and adds controller, display and multiplayer options.
 
-### Can I use arcade Twin-Sticks?
+### Does PROJECT OT change arcade gameplay timing?
 
-Profiles are available for HORI, Tanita, Custom/Brook and the listed Raphnet adapters. Physical coverage varies by device and revision; use [Controller Setup](docs/controllers.md) and Test Controls before play.
+PROJECT OT targets native 60 FPS gameplay and 1,000 Hz controller polling. Faster polling doesn’t change move timing or guarantee a 1 ms response on screen.
+
+### Does PROJECT OT support arcade Twin-Sticks?
+
+Yes. PROJECT OT includes HORI, TANITA, Custom/Brook, Reflex Adapt and Raphnet profiles. Hardware coverage varies by device and revision. Check [Controller Setup](docs/controllers.md) and run Test Controls before playing.
+
+### Do original Saturn and Dreamcast controllers work on PC?
+
+Yes. Match your controller and USB adapter to a [Reflex Adapt or Raphnet profile](#sega-controllers-with-usb-adapters).
+
+### Can players use different controllers?
+
+Yes. Assign compatible gamepads and Twin-Sticks independently in Local VS.
 
 ### Can two players share one PC?
 
-Yes. Local VS supports two players using either a single display or two independent physical monitors.
+Yes. Share one display or give each player a monitor in Local VS.
 
-### Can I use different controllers for each player?
+### How does Arcade Cabinet Mode work?
 
-Yes. Local VS allows compatible gamepads and Twin-Sticks to be mixed, with independent player assignments.
-
-### What is Arcade Cabinet Mode?
-
-Arcade Cabinet Mode provides two persistent NAOMI cabinet environments for dedicated arcade setups, with independent player controls and displays. Unlike standard Local VS, it is designed around the operation of two arcade cabinets within one PROJECT OT experience.
+One PC runs two persistent NAOMI cabinet environments. Each cabinet keeps independent controls and display settings for dedicated arcade setups.
 
 ### Does PROJECT OT support widescreen and ultrawide monitors?
 
-Yes. PROJECT OT supports original 4:3 presentation and expanded 16:9, 21:9 and 32:9 rendering in supported configurations.
+Yes. Supported layouts include original 4:3, widescreen 16:9, ultrawide 21:9 and super ultrawide 32:9.
 
-### Can I play over Wi-Fi?
+### Does LAN VS work over Wi-Fi?
 
-Yes. Completed development matches and extended sessions included Ethernet and Wi-Fi. Wired Ethernet is recommended; a previously observed Wi-Fi dropout, intermittent `0xB002` and selected recovery cases remain open. See the [LAN guide](docs/lan-vs.md) and [known issues](docs/known-issues.md#lan-vs).
+Yes. RC1 testing included completed matches and extended sessions over Wi-Fi and Ethernet. **Wired Ethernet recommended.** RC1 records include a Wi-Fi dropout, intermittent `0xB002` errors and recovery issues. See [LAN guide](docs/lan-vs.md) and [known issues](docs/known-issues.md#lan-vs).
 
-### Does PROJECT OT include the original game?
+### Does RC2 support online play?
 
-No. Players must provide their own legally obtained game and required firmware.
+RC2 supports local networks only. No internet netplay or rollback.
 
-### Is PROJECT OT open source?
+### Does VMU support cover every mode?
 
-The corrected Flycast-derived runtime source is public; see [Runtime Source & Licensing](#runtime-source--licensing). The C# Experience source remains private. Its source-scope and installation obligations, and proposed recipient terms, remain under review; repository separation does not settle that boundary.
+Yes. Solo and 1P Training use P1. Local VS and 2P Training support separate cards. LAN VS uses each station’s local P1 card. [VMU setup](docs/multiplayer.md)
+
+### Can players import existing VMU saves?
+
+Yes. Use supported BIN or VMU card images. Keep matching VMI and VMS files together when importing individual saves.
+
+### Can 2P Training record an opponent’s moves?
+
+Yes. Record either player into one of six shared slots. Choose Once, Loop or Random and control your side during playback. [Training guide](docs/training-and-arenas.md)
+
+### Where can players check startup, active and recovery frames?
+
+Press F4 during Training to cycle through Frame Data and Frame Meter views. Each player gets independent readouts in 2P Training.
+
+### How do players select AJIM, Prototype Temjin or Prototype Raiden?
+
+Enable **Unlock Hidden Characters** in Gameplay settings. Follow [character select inputs](#secret-virtuaroids) for each VR.
+
+### How do players unlock secret arenas?
+
+In VS, highlight Random or Floating Carrier and use [arena inputs](#secret-arenas). In Training, choose a stage directly.
+
+### Does PROJECT OT include game files?
+
+No. Supply your own legally obtained game and firmware.
+
+### Which parts of PROJECT OT include source code?
+
+PROJECT OT publishes corrected Flycast-derived runtime source. C# Experience launcher source remains private. Separate repositories don’t settle launcher source obligations, installation requirements or proposed recipient terms. See [Runtime Source & Licensing](#runtime-source--licensing).
 
 ## Runtime Source & Licensing
 
-The [matching corrected Flycast runtime source release](https://github.com/hyp36rmax/flycast-lean-voot/releases/tag/source-v0.5.0-rc.1-corrected) contains both Solo/Local and LAN variants, dependency source, build materials, copyright and license notices, and hosted protocol documentation. Download the attached `Flycast-Lean-VOOT-v0.5.0-rc.1-Corrected-Source.zip` and [checksums](https://github.com/hyp36rmax/flycast-lean-voot/releases/download/source-v0.5.0-rc.1-corrected/SHA256SUMS.txt).
-
-| Component | SHA-256 |
-| --- | --- |
-| Solo/Local runtime | `43DEE4CF0CBEC6AA731D33C765C06F8B1C29AB32BB6E75B06225E1A26FE4A022` |
-| LAN runtime | `6AE1C948213BB0A501A6192CE2082FED7804DCB198886B264E24768A47EDA713` |
-| Source bundle | `AFB826268100CEAF898A53B5BFD64314C0765778EA2065C698ECAAA0ADDF495F` |
-
-Anonymous source retrieval and checksums were verified. Independent bit-for-bit build reproducibility has not been established. The runtime and dependencies retain their applicable licenses; this documentation adds no proprietary restrictions to them. Public native-runtime source delivery does not resolve the Experience source-scope or installation obligations, approve its proposed recipient terms, or establish full compliance clearance. See [legal notes](LEGAL.md).
+[Archived RC1 release notes - validation, known limitations, runtime source and licensing](RELEASE-NOTES-v0.5.0-rc.1.md)
 
 ## Behind PROJECT OT
 
-PROJECT OT began with a simple goal: preserve the original arcade experience while improving how we enjoy it on modern hardware.
+PROJECT OT started with a simple goal. Keep original arcade gameplay intact and make VOOT easier to play on modern hardware.
 
-From modern Twin-Stick support and expanded displays to bringing linked NAOMI cabinets together, each improvement has been part of a larger effort to keep the original game accessible.
+Plug in two sets of Twin-Sticks, set up two displays and play head-to-head, just like a pair of linked NAOMI cabinets.
 
-[Read Our Story](docs/development-history.md)
-
-## Known limitations in this candidate
-
-- The exact final corrected RC full physical retest was not repeated; selected controller reconnection/reassignment, first-frame display and recovery checks remain open.
-- Intermittent cross-PC `0xB002`, a previously observed Wi-Fi dropout and selected role-reversal/recovery cases remain unresolved.
-- Higher-resolution damage-flash checks and the Local VS Windows firewall-dialog trigger remain open.
-- Internet Netplay, rollback, spectators and gameplay-triggered rumble are not offered features.
-
-Read [Known Issues](docs/known-issues.md) before testing. [F12 Feedback & Diagnostics](docs/feedback.md) records a local report; it does not upload anything automatically.
+[Read more about PROJECT OT](docs/development-history.md)
 
 ## Downloads & Support
 
 [Downloads & Releases](https://github.com/hyp36rmax/project-ot/releases) | [Pick Up & Play](docs/getting-started.md) | [Compatible Controllers](docs/controllers.md) | [Known Issues](docs/known-issues.md) | [Report a Problem](https://github.com/hyp36rmax/project-ot/issues) | [Credits](CREDITS.md)
 
-**The public RC is available. Development gameplay acceptance is established; additional final-RC recovery coverage and the Experience licensing review remain open.**
-
 ---
 
-PROJECT OT is an unofficial fan project, not affiliated with or endorsed by SEGA. Original game content and trademarks belong to their respective owners. Commercial game ROMs and proprietary NAOMI BIOS files are not included.
+PROJECT OT remains an unofficial fan project with no SEGA affiliation or endorsement. Original game content and trademarks belong to their respective owners.
 
-**Preserve the game. Improve the experience.**
+**Preserve VOOT. Improve how you play.**

@@ -71,6 +71,10 @@ No ROM or BIOS archives are included. Shared .NET and app-local VC++ runtime DLL
 
 See [Getting Started](docs/getting-started.md), [Controllers](docs/controllers.md), [Display](docs/display.md) and [Audio](docs/audio.md) for the existing candidate guidance.
 
+## Release candidate status · RC1
+
+[Public Release Candidate 1](https://github.com/hyp36rmax/project-ot/releases/tag/v0.5.0-rc.1) (`v0.5.0-rc.1`) and matching corrected runtime source remain available.
+
 ## Completed development validation
 
 - Consolidated gameplay UAT: **38/38 PASS**, including accepted Solo, linked Local VS and cross-PC LAN VS gameplay.
@@ -101,6 +105,10 @@ Known limitations retained from the qualified reports:
 
 These are recorded limitations and deferred checks, not newly reproduced defects or new physical PASS results. See [Known Issues](docs/known-issues.md). Optional enhancements remain deferred.
 
+- RC1 offered no internet netplay, rollback, spectator mode or gameplay-triggered rumble.
+
+See [release readiness](docs/release-guide.md) and [Feedback & Diagnostics](docs/feedback.md).
+
 ## Feedback
 
 Press F12 at Title, Settings or gameplay for **Feedback & Diagnostics**. Select context and Working / Issue Found / Not Tested, add optional details or tester alias, then use **Export Report + Diagnostics**.
@@ -111,7 +119,19 @@ Reports are exported locally; nothing is uploaded automatically. Review diagnost
 
 SEGA and the original Virtual-On creators made the game this project preserves. [Flycast](https://github.com/flyinghead/flycast), flyinghead and its contributors provide the runtime foundation, building on [reicast](https://github.com/skmp/reicast-emulator) and other contributors. See [Credits](CREDITS.md) for the existing acknowledgments.
 
-The [corrected runtime source release](https://github.com/hyp36rmax/flycast-lean-voot/releases/tag/source-v0.5.0-rc.1-corrected) supplies both matching runtime variants, dependencies, build materials, notices and hosted protocol documentation. Anonymous access and checksums were verified. See [Runtime Source & Licensing](README.md#runtime-source--licensing) for the executable and source-bundle hashes. Independent bit-for-bit build reproducibility is not established.
+## Runtime Source & Licensing
+
+[Corrected RC1 runtime source](https://github.com/hyp36rmax/flycast-lean-voot/releases/tag/source-v0.5.0-rc.1-corrected) covers Solo/Local and LAN variants, dependencies, build materials, copyright and license notices, plus hosted protocol documentation. Download `Flycast-Lean-VOOT-v0.5.0-rc.1-Corrected-Source.zip` and [checksums](https://github.com/hyp36rmax/flycast-lean-voot/releases/download/source-v0.5.0-rc.1-corrected/SHA256SUMS.txt).
+
+| Component | SHA-256 |
+| --- | --- |
+| Solo/Local runtime | `43DEE4CF0CBEC6AA731D33C765C06F8B1C29AB32BB6E75B06225E1A26FE4A022` |
+| LAN runtime | `6AE1C948213BB0A501A6192CE2082FED7804DCB198886B264E24768A47EDA713` |
+| Source bundle | `AFB826268100CEAF898A53B5BFD64314C0765778EA2065C698ECAAA0ADDF495F` |
+
+Anonymous source downloads and checksums passed verification. Independent bit-for-bit rebuilds remain unverified. Runtime and dependency licenses still apply. Documentation adds no proprietary restrictions. Publishing native runtime source alone doesn’t establish full compliance, settle Experience source or installation obligations, or approve proposed recipient terms. See [legal notes](LEGAL.md).
+
+The [corrected runtime source release](https://github.com/hyp36rmax/flycast-lean-voot/releases/tag/source-v0.5.0-rc.1-corrected) supplies both matching runtime variants, dependencies, build materials, notices and hosted protocol documentation. Anonymous access and checksums were verified. See [Runtime Source & Licensing](#runtime-source--licensing) for the executable and source-bundle hashes. Independent bit-for-bit build reproducibility is not established.
 
 The published native-runtime source includes the CDI-exclusion correction. Any additional Experience host/interface/build/install source obligations remain unresolved, and the proposed Experience recipient terms still require maintainer approval and a supported licensing determination. Public runtime source delivery does not establish full distribution clearance or grant rights to third-party material.
 

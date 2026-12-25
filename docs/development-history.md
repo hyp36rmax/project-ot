@@ -149,7 +149,7 @@ For me, the important achievement is being able to bring the original linked com
 
 As the runtime and multiplayer capabilities developed, another challenge became clear.
 
-Players shouldn't have to manage separate emulator windows, manually assign cabinet roles or navigate complicated technical settings every time they want to play.
+Players shouldn't have to manage separate Runtime windows, manually assign cabinet roles or navigate complicated technical settings every time they want to play.
 
 PROJECT OT needed its own identity and a straightforward way to bring everything together.
 

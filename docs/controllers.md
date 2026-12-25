@@ -1,45 +1,33 @@
-# Gamepads and arcade Twin-Sticks
+# Controllers and display shortcuts
 
-Open **Settings → Controllers**. Choose **Gamepad** for Xbox, compatible PlayStation/XInput and other compatible dual-analog gamepads. Gamepads share one control type; there are no manufacturer-specific Gamepad choices.
+[Overview](../README.md) · [Player identity](multiplayer.md)
 
-Arcade profiles include **HORI Twin Stick EX**, **Tanita**, **Custom / Brook**, **Raphnet Dreamcast v1** and **Raphnet Saturn v2**. HORI has one visible selection. Use the matching adapter/profile and check your hardware in Test Controls; see [Known Issues](known-issues.md#controllers) for variant coverage.
+At the title screen, hold Start on the intended controller, release it and tap again when prompted. For Local VS, claim each device separately. Use **Controllers** to confirm ownership and the hardware profile. Use **Network** to change player names.
 
-## Physically Tested Configurations
+## Twin-Sticks
 
-Development acceptance includes:
+| Profile | Special | Quick Message |
+|---|---|---|
+| HORI | Tap Back or Start | Hold A with the left lever during the intro |
+| Tanita | Tap Square or Start | Hold Select with the left lever during the intro |
 
-- Xbox dual-analog Solo gameplay: **10/10 physical PASS**.
-- Xbox P1 / HORI Twin-Stick EX P2 Local VS with independent linked gameplay.
-- Tanita Twin-Stick P1 / HORI Twin-Stick EX P2 Local VS.
-- LAN controller ownership and focus: **9/9 physical PASS**.
+These shortcuts apply to the selected hardware profile. On a custom PCB, check the right lever mapping before choosing a profile. Some adapters report directions as face buttons. Use the in-game profile hints to verify the mapping.
 
-The controller-module integration regression recorded **101/101 automated PASS** across Coordinator, presentation, controller and shell checks. This is a combined integration total, not 101 controller-only unit tests or physical hardware cases.
+## Keyboard shortcuts
 
-These are accepted development configurations, not a complete repeat on the final corrected RC. Other PlayStation, Brook, Raphnet and hardware/adapter revisions are available profiles rather than blanket physical certifications. Specific reconnection, reassignment and identity-recovery cases remain open; see [validation history](validation-history.md).
+| Key | Function |
+|---|---|
+| Esc | Open the operator menu during play |
+| F4 | Cycle Training overlay views through Off |
+| F6 | Cycle aspect ratio in Solo, Training and LAN VS |
+| F7 | Show or hide display information |
+| F8 | Show or hide FPS |
+| F9 | Cycle VMU overlay through Off, Compact and Enhanced |
 
-## Assign a player
+F7 and F8 apply to both Local VS views. On LAN, each station controls its own display.
 
-1. Connect from Title or Controllers. On Controllers, select Player 1 or Player 2 first.
-2. Release the controls to neutral, then hold **Start for 750 ms**.
-3. Release Start and **tap it again to confirm**. This tap assigns the device without activating a menu item. Another long hold does not confirm.
-4. Check the connected-player message and open **Test Controls**.
+## Display setup
 
-Each player needs a different device. Keyboard fallback belongs to P1; Local VS needs a physical P2 controller. On each LAN station, claim the local controller as P1. Reclaim an ambiguous reconnected XInput device rather than trusting its old connection slot.
+Start with 4:3 for the original framing. Hor+ expands horizontal coverage. Vert+ expands vertical coverage where the selected layout supports it. For a stacked or side-by-side setup, check the shape of each player's viewport. On two monitors, verify the display assignment before players claim their sides.
 
-## Test and customize
-
-Test both levers' Up, Down, Left, Right, Weapon and Dash contacts, including simultaneous inputs and release to neutral.
-
-Use enabled binding prompts to customize controls. Fixed Twin-Stick mappings are read-only. Resolve conflicts with **Swap** or **Cancel**. Calibrate gamepad sticks one at a time; adjust dead zones and X/Y inversion separately.
-
-Accepted binding edits auto-save. Cancel stops the active capture, not earlier edits. Where an assignment screen offers Save/Cancel, they apply to that pending selection. **Restore Defaults** affects the current control type and offers **Undo**.
-
-A short gameplay Start press is the arcade Start input; the longer menu gesture has a different purpose.
-
-## Returning to Title
-
-An earlier controller-navigation report after Solo was not reproduced on physical retest. The RC preserves existing routing. If it recurs, use keyboard or mouse to open [F12 Feedback](feedback.md), and record the player assignments and claim order. Clicking or reconnecting is not an accepted correction.
-
-![Controller Settings with a Tanita Twin-Stick assigned to Player 1](../assets/screenshots/controller-settings.png)
-
-Controller Settings in this capture shows a Tanita profile assigned to P1. This is not certification of every listed device or adapter.
+Use **Graphics** for rendering quality and VSync. Use **Display** for layout and on-screen information. If performance drops with two views, try a lower internal rendering resolution first.

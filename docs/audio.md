@@ -24,6 +24,6 @@ Valid changes save automatically for each mode; wait for the saved status. An un
 
 See [Troubleshooting](troubleshooting.md) for silent output.
 
-![Audio Settings showing Solo volume at 100% and Mute Off](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@765f9192abbd1eb33eac36ebbe25d03b9c1e1537/assets/screenshots/audio-settings.png)
+![Solo audio with Master Volume at 100%, Mute Off and left and right speaker tests](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@e25d6970e1c4bb29c18d55d6292f501fe7c5af65/assets/rc2/guide-audio.png)
 
-Solo Audio Settings at 100% Master Volume with Mute Off. Speaker tests and endpoint configuration are separate from live gameplay-routing qualification.
+**Solo: Speaker Test** lets you check left and right channels separately. This example uses System Default with Master Volume at 100% and Mute Off.

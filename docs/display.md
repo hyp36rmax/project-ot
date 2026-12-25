@@ -1,6 +1,6 @@
 # Display settings and Hor+ widescreen
 
-Open **Settings → Display** at Title. Choose the session, arrangement, monitors, aspect ratio and rendering quality before starting play.
+Open **Settings → Display** at Title. Choose the session, arrangement, monitors and aspect ratio before starting play. Open **Settings → Graphics** for Rendering Quality.
 
 ## Aspect ratio and quality
 
@@ -37,6 +37,6 @@ Solo and Local VS keep separate preferences. Edits save automatically; changes n
 
 Check the fallback arrangement if a saved monitor is missing. Return to Title before changing cables or desktop topology. If recovery fails, retain the message and use [Troubleshooting](troubleshooting.md); do not delete all preferences.
 
-![Display Settings showing Solo, 16:9 and Ultra 1440p](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@765f9192abbd1eb33eac36ebbe25d03b9c1e1537/assets/screenshots/display-settings.png)
+![Local VS on one 32:9 display with P1 and P2 side by side](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@e25d6970e1c4bb29c18d55d6292f501fe7c5af65/assets/rc2/guide-display.png)
 
-Solo Display Settings with 16:9, Ultra 1440p and Borderless Windowed selected. The configuration view does not establish the runtime presentation or physical acceptance.
+**Local VS: Single Display** shows P1 on the left and P2 on the right. This example uses 32:9 with Borderless Windowed selected.

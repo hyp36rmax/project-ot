@@ -1,9 +1,9 @@
 # Gameplay settings: Arcade Cabinet Mode
 
-Open **Settings → Gameplay** for the existing Arcade Cabinet Mode settings interface. The capture shows **Off** selected; its summary applies to the next same-PC Local VS session.
+Open **Settings → Gameplay**. Under **Versus**, select **Arcade Cabinet Mode**. Changes apply to your next Local VS session.
 
-![Arcade Cabinet Mode settings interface with Off selected](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@765f9192abbd1eb33eac36ebbe25d03b9c1e1537/assets/screenshots/gameplay-settings.png)
+![Gameplay settings with Arcade Cabinet Mode set to Off under Versus](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@e25d6970e1c4bb29c18d55d6292f501fe7c5af65/assets/rc2/guide-gameplay.png)
 
-This is the Arcade Cabinet Mode settings interface, not a gameplay capture. See [Local VS](local-vs.md#arcade-cabinet-mode) for the mode and session guidance. The screenshot's help text does not establish additional Pause or controller qualification.
+**Arcade Cabinet Mode: Off** in this example. Turn it on to keep both cabinets running between matches. See [Local VS](local-vs.md#arcade-cabinet-mode) for session controls.
 
 [Player guides](README.md) · [Known issues](known-issues.md)

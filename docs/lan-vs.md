@@ -18,12 +18,16 @@ This development history is retained; it is not a repeated full physical cycle o
 
 ## Match Board
 
-1. Open **Multiplayer → Link Play → LAN VS**. Discovery starts on entry.
+1. Select **LAN VS** from Title. Discovery starts on entry.
 2. Select **Join** to make your station available for invitations.
 3. Select an available opponent. A mouse click highlights; double-click, keyboard Enter or controller Confirm challenges. Selecting an opponent also joins the board if needed.
 4. The other player chooses **Accept**, then both choose **Ready**.
 
-Busy or incompatible stations cannot be challenged. Expired entries disappear. Set neutral **Player Name** and **Station Name** through Network Settings, available from the board and **Title → Settings → Network**. Both routes edit the same saved values.
+Busy or incompatible stations cannot be challenged. Expired entries disappear. Open **Network Settings** from Match Board or **Settings → Network** from Title. **Player 1 Name** identifies your player. **Station Name** identifies your PC.
+
+![Network Settings with Discovery Visibility turned on](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@e25d6970e1c4bb29c18d55d6292f501fe7c5af65/assets/rc2/guide-lan-vs.png)
+
+**Discovery Visibility: On** lets other players find your station on LAN.
 
 ## Direct Connect
 
@@ -35,6 +39,3 @@ Linked gameplay can continue while the Experience menu is open. Confirm **Return
 
 For an empty board or inconsistent wireless connection, follow [Troubleshooting](troubleshooting.md#lan-stations-cannot-connect). Direct Connect does not bypass compatibility or Windows permissions. See [Windows network access](network-access.md). Current package limits are in [Known Issues](known-issues.md#lan-vs).
 
-![LAN VS Match Board showing three available stations and Direct Connect](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@765f9192abbd1eb33eac36ebbe25d03b9c1e1537/assets/screenshots/lan-vs.png)
-
-The Match Board capture shows three available stations and Direct Connect. That image does not limit the separate seven-setup discovery history or represent seven simultaneous PCs. Physical LAN matches are documented above; Internet NETPLAY VS remains unavailable.

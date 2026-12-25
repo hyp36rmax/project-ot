@@ -265,9 +265,9 @@ Tests used synthetic inputs and different input paths. Results cover software ti
 
 ## Screenshots & Gameplay
 
-| Solo: Close range | Local VS: Stacked |
+| Solo: Runway | Local VS: Stacked |
 |---|---|
-| ![Solo combat at close range on a runway](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@362098c2b1398e13de38a4838c160be2feae1245/assets/rc2/solo-close-range.png) | ![Both players caught in a blast from opposite viewpoints](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@362098c2b1398e13de38a4838c160be2feae1245/assets/rc2/local-stacked-blast.png) |
+| ![Solo combat on a runway](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@ffbaa20f255946e1856c4bfc9187c2f50d56c840/assets/rc2/solo-runway.png) | ![Both players caught in a blast from opposite viewpoints](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@362098c2b1398e13de38a4838c160be2feae1245/assets/rc2/local-stacked-blast.png) |
 | **LAN VS: Distorted Shrine** | **LAN VS: Tangram Zero Orbit** |
 | ![Close-range hit at Distorted Shrine from P1's view](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@362098c2b1398e13de38a4838c160be2feae1245/assets/rc2/lan-shrine-impact.png) | ![P2 firing across Tangram Zero Orbit in zero gravity](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@362098c2b1398e13de38a4838c160be2feae1245/assets/rc2/lan-orbit-crossfire.png) |
 

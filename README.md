@@ -1,5 +1,5 @@
 <!-- POT-MEDIA03:branding -->
-<p><img src="assets/branding/project-ot-logo.png" alt="PROJECT OT — VO Experience logo" width="420"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@765f9192abbd1eb33eac36ebbe25d03b9c1e1537/assets/branding/project-ot-logo.png" alt="PROJECT OT — VO Experience logo" width="420"></p>
 <!-- /POT-MEDIA03:branding -->
 
 # PROJECT OT
@@ -25,7 +25,7 @@ Built around the original arcade release, the goal is to make *Oratorio Tangram*
 | Command Guide | Look up VR-specific moves, cancels and advanced techniques. |
 | Secret arenas | Play four additional stages in Training, Local VS and LAN VS. |
 
-![Local VS with both players fighting side by side](assets/rc2/local-vertical-combat.jpg)
+![Local VS with both players fighting side by side](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@765f9192abbd1eb33eac36ebbe25d03b9c1e1537/assets/rc2/local-vertical-combat.jpg)
 
 <!-- VIDEO SLOT: Christmas showcase -->
 <!-- VIDEO SLOT: Attract mode -->
@@ -71,7 +71,7 @@ Configure controllers, displays and audio in one place. Launch Solo, Local VS or
 
 Claim a controller at startup, pick your Virtuaroid (VR) and take on CPU opponents.
 
-![Solo combat](assets/rc2/solo-combat.jpg)
+![Solo combat](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@765f9192abbd1eb33eac36ebbe25d03b9c1e1537/assets/rc2/solo-combat.jpg)
 
 <!-- VIDEO SLOT: Solo -->
 
@@ -119,7 +119,7 @@ Play linked cabinet matches on one Windows PC.
 
 **Single display** — Play side by side or stack P1 above P2. Each player gets independent controls and a separate view.
 
-![Local VS with P1 above P2](assets/rc2/local-stacked-combat.jpg)
+![Local VS with P1 above P2](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@765f9192abbd1eb33eac36ebbe25d03b9c1e1537/assets/rc2/local-stacked-combat.jpg)
 
 <!-- VIDEO SLOT: Local VS -->
 
@@ -145,7 +145,7 @@ Match Board lets players discover available stations, challenge opponents, accep
 
 Each PC uses its own Player 1 name and VMU, regardless of who hosts. Press F6 during a match to change aspect ratio. Under Display, switch Player Name and Network Ping on or off independently. Both default to Off. Ping shows round-trip time in milliseconds when available.
 
-![LAN VS on Space Carrier with player name and ping](assets/rc2/lan-space-carrier-p1.jpg)
+![LAN VS on Space Carrier with player name and ping](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@765f9192abbd1eb33eac36ebbe25d03b9c1e1537/assets/rc2/lan-space-carrier-p1.jpg)
 
 <!-- VIDEO SLOT: LAN VS with ping -->
 
@@ -170,7 +170,7 @@ Vert+ shows more above and below your VR in supported layouts.
 
 | Network · player names | Display · gameplay overlays |
 |---|---|
-| ![RC2 player identity and station settings](assets/rc2/network.png) | ![RC2 display layout, player name and ping options](assets/rc2/display.png) |
+| ![RC2 player identity and station settings](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@765f9192abbd1eb33eac36ebbe25d03b9c1e1537/assets/rc2/network.png) | ![RC2 display layout, player name and ping options](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@765f9192abbd1eb33eac36ebbe25d03b9c1e1537/assets/rc2/display.png) |
 
 [Display Settings](docs/display.md)
 
@@ -190,13 +190,13 @@ Open **Settings → Gameplay → Refresh VMU Library** and assign your cards bef
 
 [VMU setup and importing saves](docs/multiplayer.md)
 
-![Both custom VMU emblems in two-player Training](assets/rc2/2p-training-vmu-large.jpg)
+![Both custom VMU emblems in two-player Training](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@765f9192abbd1eb33eac36ebbe25d03b9c1e1537/assets/rc2/2p-training-vmu-large.jpg)
 
 ### 1P and 2P Training
 
 Want to punish a dash attack? Record it, loop it and practice your counter. Record a second attack with your opponent’s controller, then switch to Random and react to either attack.
 
-![1P Training with input history, rhythm and frame meters](assets/rc2/training-osd.jpg)
+![1P Training with input history, rhythm and frame meters](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@765f9192abbd1eb33eac36ebbe25d03b9c1e1537/assets/rc2/training-osd.jpg)
 
 | Training tool | What to look for |
 |---|---|
@@ -208,7 +208,7 @@ Want to punish a dash attack? Record it, loop it and practice your counter. Reco
 
 Press F4 to cycle overlays through Off. In 2P Training, each player gets independent readouts.
 
-![Separate P1 and P2 training readouts during combat](assets/rc2/2p-training-osd.jpg)
+![Separate P1 and P2 training readouts during combat](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@765f9192abbd1eb33eac36ebbe25d03b9c1e1537/assets/rc2/2p-training-osd.jpg)
 
 <!-- VIDEO SLOT: 2P Training recording and playback -->
 
@@ -220,7 +220,7 @@ Open **VR Moves** for special moves and cancels unique to your Virtuaroid. **Bas
 
 | VR Moves | Advanced Techniques |
 |---|---|
-| ![Temjin special moves and cancels](assets/rc2/guide-vr-moves.png) | ![Command Guide technique breakdown](assets/rc2/guide-advanced-techniques.png) |
+| ![Temjin special moves and cancels](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@765f9192abbd1eb33eac36ebbe25d03b9c1e1537/assets/rc2/guide-vr-moves.png) | ![Command Guide technique breakdown](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@765f9192abbd1eb33eac36ebbe25d03b9c1e1537/assets/rc2/guide-advanced-techniques.png) |
 
 ### Secret Virtuaroids
 
@@ -234,7 +234,7 @@ For Solo and Local VS, set **Settings → Gameplay → Unlock Hidden Characters*
 
 Release both Turbos before confirming to select standard Temjin or Raiden. In Training, choose AJIM or either prototype directly as your opponent.
 
-![Prototype Temjin at Distorted Shrine](assets/rc2/prototype-temjin.png)
+![Prototype Temjin at Distorted Shrine](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@765f9192abbd1eb33eac36ebbe25d03b9c1e1537/assets/rc2/prototype-temjin.png)
 
 ### Secret Arenas
 
@@ -251,33 +251,25 @@ Tangram Zero Orbit has no ground or arena obstacles. Training Grid has a bounded
 
 | Distorted Shrine | Tangram Zero Orbit |
 |---|---|
-| ![AJIM in Distorted Shrine](assets/rc2/ajim-distorted-shrine.jpg) | ![Combat in zero gravity](assets/rc2/tangram-zero-orbit.jpg) |
+| ![AJIM in Distorted Shrine](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@765f9192abbd1eb33eac36ebbe25d03b9c1e1537/assets/rc2/ajim-distorted-shrine.jpg) | ![Combat in zero gravity](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@765f9192abbd1eb33eac36ebbe25d03b9c1e1537/assets/rc2/tangram-zero-orbit.jpg) |
 | **Space Carrier** | **Training Grid** |
-| ![Prototype Raiden on Space Carrier](assets/rc2/space-carrier-prototype-raiden.jpg) | ![Training Grid combat](assets/rc2/training-grid.jpg) |
+| ![Prototype Raiden on Space Carrier](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@765f9192abbd1eb33eac36ebbe25d03b9c1e1537/assets/rc2/space-carrier-prototype-raiden.jpg) | ![Training Grid combat](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@765f9192abbd1eb33eac36ebbe25d03b9c1e1537/assets/rc2/training-grid.jpg) |
 
 ### Local VS Input Timing and Frame Pacing
 
 Short pre-RC2 combat tests showed a **2.20 ms (21%)** drop in software input time. P1 and P2 medians averaged **8.39 ms**, down from **10.59 ms**. A separate renderer test showed **33% shorter P95 frame intervals**.
 
-![Local VS software timing comparison. Median input time fell from 10.59 to 8.39 ms and P95 frame interval from 28.55 to 19.20 ms.](assets/rc2/local-vs-timing.png)
+![Local VS software timing comparison. Median input time fell from 10.59 to 8.39 ms and P95 frame interval from 28.55 to 19.20 ms.](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@765f9192abbd1eb33eac36ebbe25d03b9c1e1537/assets/rc2/local-vs-timing.png)
 
 Tests used synthetic inputs and different input paths. Results cover software timing only, excluding physical button-to-screen latency. [Compare runtimes and review test conditions](RELEASE-NOTES.md#what-changed-during-combat).
 
 ## Screenshots & Gameplay
 
-Player-supplied RC1 screenshots show menus and gameplay. Refer to validation records for hardware coverage and LAN endurance results.
-
-![Project OT Title menu with Solo, Multiplayer, Settings and Exit](assets/screenshots/title-menu.png)
-
-**Title Menu** — PROJECT OT startup screen.
-
-![Local VS combat with independent player views stacked on one display](assets/screenshots/local-vs.png)
-
-**Local VS** — linked two-player gameplay with P1 above P2.
-
-![Multiplayer menu with Local VS, Link Play and Back](assets/screenshots/multiplayer.png)
-
-**Multiplayer** — choose local or linked play. No internet NETPLAY VS.
+| Solo: Close range | Local VS: Stacked |
+|---|---|
+| ![Solo combat at close range on a runway](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@362098c2b1398e13de38a4838c160be2feae1245/assets/rc2/solo-close-range.png) | ![Both players caught in a blast from opposite viewpoints](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@362098c2b1398e13de38a4838c160be2feae1245/assets/rc2/local-stacked-blast.png) |
+| **LAN VS: Distorted Shrine** | **LAN VS: Tangram Zero Orbit** |
+| ![Close-range hit at Distorted Shrine from P1's view](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@362098c2b1398e13de38a4838c160be2feae1245/assets/rc2/lan-shrine-impact.png) | ![P2 firing across Tangram Zero Orbit in zero gravity](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@362098c2b1398e13de38a4838c160be2feae1245/assets/rc2/lan-orbit-crossfire.png) |
 
 See [player guides](docs/README.md) for Settings, Link Play and Match Board captures.
 

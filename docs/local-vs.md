@@ -24,6 +24,6 @@ The Experience menu does not guarantee synchronized pause; linked gameplay can c
 
 See [Known Issues](known-issues.md) for configuration-specific limits.
 
-![Local VS combat with independent P1 top and P2 bottom views](../assets/screenshots/local-vs.png)
+![Local VS combat with independent P1 top and P2 bottom views](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@a508710e258bdfa4682e3c76a3edb02703bec026/assets/rc2/local-stacked-duel.png)
 
 Captured linked combat with independent P1 and P2 views stacked on one display. See Display for the aspect-dependent arrangement.

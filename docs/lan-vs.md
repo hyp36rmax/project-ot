@@ -35,6 +35,6 @@ Linked gameplay can continue while the Experience menu is open. Confirm **Return
 
 For an empty board or inconsistent wireless connection, follow [Troubleshooting](troubleshooting.md#lan-stations-cannot-connect). Direct Connect does not bypass compatibility or Windows permissions. See [Windows network access](network-access.md). Current package limits are in [Known Issues](known-issues.md#lan-vs).
 
-![LAN VS Match Board showing three available stations and Direct Connect](../assets/screenshots/lan-vs.png)
+![LAN VS Match Board showing three available stations and Direct Connect](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@765f9192abbd1eb33eac36ebbe25d03b9c1e1537/assets/screenshots/lan-vs.png)
 
 The Match Board capture shows three available stations and Direct Connect. That image does not limit the separate seven-setup discovery history or represent seven simultaneous PCs. Physical LAN matches are documented above; Internet NETPLAY VS remains unavailable.

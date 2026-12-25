@@ -24,6 +24,6 @@ Valid changes save automatically for each mode; wait for the saved status. An un
 
 See [Troubleshooting](troubleshooting.md) for silent output.
 
-![Audio Settings showing Solo volume at 100% and Mute Off](../assets/screenshots/audio-settings.png)
+![Audio Settings showing Solo volume at 100% and Mute Off](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@765f9192abbd1eb33eac36ebbe25d03b9c1e1537/assets/screenshots/audio-settings.png)
 
 Solo Audio Settings at 100% Master Volume with Mute Off. Speaker tests and endpoint configuration are separate from live gameplay-routing qualification.

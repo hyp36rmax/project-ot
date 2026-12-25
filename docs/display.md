@@ -37,6 +37,6 @@ Solo and Local VS keep separate preferences. Edits save automatically; changes n
 
 Check the fallback arrangement if a saved monitor is missing. Return to Title before changing cables or desktop topology. If recovery fails, retain the message and use [Troubleshooting](troubleshooting.md); do not delete all preferences.
 
-![Display Settings showing Solo, 16:9 and Ultra 1440p](../assets/screenshots/display-settings.png)
+![Display Settings showing Solo, 16:9 and Ultra 1440p](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@765f9192abbd1eb33eac36ebbe25d03b9c1e1537/assets/screenshots/display-settings.png)
 
 Solo Display Settings with 16:9, Ultra 1440p and Borderless Windowed selected. The configuration view does not establish the runtime presentation or physical acceptance.

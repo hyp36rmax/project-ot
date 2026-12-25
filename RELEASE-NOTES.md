@@ -10,13 +10,13 @@ Two players, one PC. Play side by side, stack P1 above P2 or give each player a 
 
 | Local VS · side by side | Local VS · stacked |
 |---|---|
-| ![Local VS with both players fighting side by side](assets/rc2/local-vertical-combat.jpg) | ![Local VS with P1 above P2](assets/rc2/local-stacked-combat.jpg) |
+| ![Local VS with both players fighting side by side](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@765f9192abbd1eb33eac36ebbe25d03b9c1e1537/assets/rc2/local-vertical-combat.jpg) | ![Local VS with P1 above P2](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@765f9192abbd1eb33eac36ebbe25d03b9c1e1537/assets/rc2/local-stacked-combat.jpg) |
 
 <!-- VIDEO SLOT: Local VS -->
 
 On LAN, press **F6** during combat to change your aspect ratio independently. Under **Display**, toggle **Player Name** and **Network Ping** separately. Both default to Off. Player names use 24 px at standard scale. Ping appears only when a valid round-trip measurement becomes available.
 
-![LAN VS on Space Carrier with player name and ping](assets/rc2/lan-space-carrier-p1.jpg)
+![LAN VS on Space Carrier with player name and ping](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@765f9192abbd1eb33eac36ebbe25d03b9c1e1537/assets/rc2/lan-space-carrier-p1.jpg)
 
 <!-- VIDEO SLOT: LAN VS with ping -->
 
@@ -24,7 +24,7 @@ On LAN, press **F6** during combat to change your aspect ratio independently. Un
 
 How quickly does each player’s input register during a match? Short Local VS tests compared Flycast 2.7 with Flycast Lean VOOT during Temjin vs. Raiden combat.
 
-![Pre-RC2 Local VS software tests vs Flycast 2.7. Average median input time down 21%, share over 16.67 ms down 49%, P95 frame interval down 33%.](assets/rc2/combat-performance.png)
+![Pre-RC2 Local VS software tests vs Flycast 2.7. Average median input time down 21%, share over 16.67 ms down 49%, P95 frame interval down 33%.](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@765f9192abbd1eb33eac36ebbe25d03b9c1e1537/assets/rc2/combat-performance.png)
 
 | Local VS measurement | Flycast 2.7 | Flycast Lean VOOT |
 |---|---:|---:|
@@ -48,7 +48,7 @@ Choose **CUSTOM LOAD** at character select. Returning challengers can load again
 
 New cabinet profiles enable native VMU support. Older LAN profiles use a temporary session copy when needed, preserving original operator settings.
 
-![Both custom VMU emblems in two-player Training](assets/rc2/2p-training-vmu-large.jpg)
+![Both custom VMU emblems in two-player Training](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@765f9192abbd1eb33eac36ebbe25d03b9c1e1537/assets/rc2/2p-training-vmu-large.jpg)
 
 ## Four secret arenas
 
@@ -56,9 +56,9 @@ Play Distorted Shrine, Tangram Zero Orbit, Space Carrier and Training Grid in Tr
 
 | Distorted Shrine | Tangram Zero Orbit |
 |---|---|
-| ![AJIM in Distorted Shrine](assets/rc2/ajim-distorted-shrine.jpg) | ![Combat in zero gravity](assets/rc2/tangram-zero-orbit.jpg) |
+| ![AJIM in Distorted Shrine](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@765f9192abbd1eb33eac36ebbe25d03b9c1e1537/assets/rc2/ajim-distorted-shrine.jpg) | ![Combat in zero gravity](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@765f9192abbd1eb33eac36ebbe25d03b9c1e1537/assets/rc2/tangram-zero-orbit.jpg) |
 | **Space Carrier** | **Training Grid** |
-| ![Prototype Raiden on Space Carrier](assets/rc2/space-carrier-prototype-raiden.jpg) | ![Training Grid combat](assets/rc2/training-grid.jpg) |
+| ![Prototype Raiden on Space Carrier](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@765f9192abbd1eb33eac36ebbe25d03b9c1e1537/assets/rc2/space-carrier-prototype-raiden.jpg) | ![Training Grid combat](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@765f9192abbd1eb33eac36ebbe25d03b9c1e1537/assets/rc2/training-grid.jpg) |
 
 ## Training and Command Guide
 
@@ -70,7 +70,7 @@ Press **F4** to cycle Training overlays or turn them off. Check execution with I
 
 | 1P Training | 2P Training |
 |---|---|
-| ![Input rhythm, history and frame data](assets/rc2/training-osd.jpg) | ![Separate P1 and P2 training readouts during combat](assets/rc2/2p-training-osd.jpg) |
+| ![Input rhythm, history and frame data](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@765f9192abbd1eb33eac36ebbe25d03b9c1e1537/assets/rc2/training-osd.jpg) | ![Separate P1 and P2 training readouts during combat](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@765f9192abbd1eb33eac36ebbe25d03b9c1e1537/assets/rc2/2p-training-osd.jpg) |
 
 <!-- VIDEO SLOT: 1P Training -->
 <!-- VIDEO SLOT: 2P Training recording and playback -->
@@ -79,7 +79,7 @@ Open **VR Moves** for special moves and cancels unique to your Virtuaroid. **Bas
 
 | VR Moves | Advanced Techniques |
 |---|---|
-| ![Temjin special moves and cancels](assets/rc2/guide-vr-moves.png) | ![Command Guide technique breakdown](assets/rc2/guide-advanced-techniques.png) |
+| ![Temjin special moves and cancels](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@765f9192abbd1eb33eac36ebbe25d03b9c1e1537/assets/rc2/guide-vr-moves.png) | ![Command Guide technique breakdown](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@765f9192abbd1eb33eac36ebbe25d03b9c1e1537/assets/rc2/guide-advanced-techniques.png) |
 
 ## Controllers
 

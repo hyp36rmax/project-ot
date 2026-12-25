@@ -2,7 +2,7 @@
 
 Open **Multiplayer → Link Play**. Choose **LAN VS** for local-network play, or **Back** to return. **NETPLAY VS is unavailable**.
 
-![Link Play menu with LAN VS available, NETPLAY VS disabled and Back](../assets/screenshots/link-play.png)
+![Link Play menu with LAN VS available, NETPLAY VS disabled and Back](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@765f9192abbd1eb33eac36ebbe25d03b9c1e1537/assets/screenshots/link-play.png)
 
 LAN VS uses your local network. If Windows asks, allow Project OT or Project OT Runtime only on a trusted Private network. Direct Connect does not bypass Windows permissions or opponent consent.
 

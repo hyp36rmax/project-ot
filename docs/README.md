@@ -7,18 +7,19 @@
 ## Set up PROJECT OT
 
 1. [Getting Started](getting-started.md): Check Windows requirements, add your game files and launch PROJECT OT.
-2. [Controllers](controllers.md): Assign P1 and P2, then check inputs in **Test Controls**. See [controller profiles](../README.md#controllers--reflex-adapt-raphnet-and-arcade-twin-sticks) for traditional and modern gamepads, Twin-Sticks, Reflex Adapt, Raphnet and custom PCBs.
-3. [Display](display.md): Choose your monitor, aspect ratio and rendering quality.
-4. [Audio](audio.md): Select an output, adjust volume or mute, and test each speaker.
-5. [Gameplay](gameplay.md): Set up Arcade Cabinet Mode.
+2. [Controllers](controllers.md): Assign P1 and P2, then check inputs in **Test Controls**. See [controller profiles](controllers.md#choose-a-profile) for traditional and modern gamepads, Twin-Sticks, Reflex Adapt, Raphnet and custom PCBs.
+3. [Display](display.md): Choose monitors and compare [stacked, side-by-side and dual layouts](display.md#single-display-and-dual-display-vs).
+4. [Graphics](display.md#graphics): Set Rendering Quality, VSync and filtering.
+5. [Audio](audio.md): Select an output, adjust volume or mute, and test each speaker.
+6. [Gameplay](gameplay.md): Set round rules, unlock hidden VRs, assign VMUs and configure Arcade Cabinet Mode.
 
 ## Choose how to play
 
 | Mode | Start here |
 | --- | --- |
 | [Solo](solo.md) | Face CPU opponents in arcade mode. |
-| [Local VS](multiplayer.md#local-vs) | Play on one PC. Choose side by side, stacked or [dual displays](local-vs.md). |
-| [LAN VS](multiplayer.md#lan-vs) | Connect two PCs over Ethernet or Wi-Fi. Use [Direct Connect](lan-vs.md#direct-connect) if discovery fails. |
+| [Local VS](local-vs.md) | Play on one PC. Choose side by side, stacked or [dual displays](local-vs.md). |
+| [LAN VS](lan-vs.md) | Connect two PCs over Ethernet or Wi-Fi. Use [Direct Connect](lan-vs.md#direct-connect) if discovery fails. |
 | [Training](training-and-arenas.md) | Practice solo or [record a two-player drill](training-and-arenas.md#record-a-two-player-drill). Open [Command Guide](training-and-arenas.md#practice-a-move) for inputs and timing. |
 
 [Load a custom VR from VMU](multiplayer.md#load-a-custom-vr) · [Secret Virtuaroids](../README.md#secret-virtuaroids) · [Secret arena inputs](training-and-arenas.md#secret-arena-inputs) · [Player names and ping](multiplayer.md#player-name-and-network-ping)

@@ -4,21 +4,21 @@
 
 ## Controllers
 
-If a controller works in menus but stops responding in combat, return focus to PROJECT OT. Open **Controllers** and check player assignments. After reconnecting a device, reclaim it if ownership looks wrong.
+If a controller works in menus but stops responding in combat, return focus to PROJECT OT. Open **Settings → Controllers** and check player assignments. After reconnecting a device, reclaim it if ownership looks wrong.
 
 In **Test Controls**, check both lever directions, simultaneous inputs and button releases for each player. Hardware revisions, USB adapters and custom PCB wiring can change input mappings. See [controller setup](controllers.md).
 
 ## Display
 
-Choose Original 4:3, Hor+ or Vert+ to suit your display. For Local VS, choose side by side, stacked or dual displays. Available layouts depend on monitor configuration and resolution, including ultrawide setups.
+For Local VS on one display, choose **16:9** or **21:9** with Borderless Windowed or Desktop Fullscreen to switch between **Stacked Hor+** and **Side by Side Vert+**. At 4:3, players stack vertically. At 32:9, players sit side by side. [Compare layouts](display.md#single-display-and-dual-display-vs)
 
 After changing monitors, check both player views before choosing **Keep**. Choose **Revert** if placement looks wrong. Restart your session for launch-only changes. In LAN VS, press **F6** to change aspect ratio independently on each PC. See [display settings](display.md).
 
 ## Audio
 
-Fresh installs start at 100% Master Volume with Mute off. Check volume before testing. After reconnecting speakers or a headset, review Windows output settings and run **Left** and **Right** speaker tests under [Audio](audio.md).
+Fresh installs start at 100% Master Volume with Mute off. Check volume before testing. After reconnecting speakers or a headset, review Windows output settings and run **Test Left** and **Test Right** speaker tests under [Audio](audio.md).
 
-Local VS shares one gameplay output. **Separate Audio** preferences and speaker tests don't confirm separate gameplay audio for P1 and P2.
+Local VS shares one gameplay output. **Separate Saved Tests** lets you check speaker channels for each player independently.
 
 ## LAN VS
 

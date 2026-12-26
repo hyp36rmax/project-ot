@@ -5,6 +5,8 @@
 **Version** v0.8.0-rc.2  
 **Candidate** `RC-v0.8.0-rc.2-GOLD03-AJIM01-C7F22D1B595EB561`
 
+For play, download [ProjectOT-v0.8.0-rc.2-Windows-x64.zip](https://github.com/hyp36rmax/project-ot/releases/tag/v0.8.0-rc.2). Developers can also download [matching native Runtime source](https://github.com/hyp36rmax/flycast-lean-voot/releases/tag/source-v0.8.0-rc.2). GitHub’s automatic source archives contain repository snapshots. Choose the named Windows ZIP to play.
+
 Use the hashes below only with this exact archive pair. If either file changes, use the checksums issued with the replacement pair.
 
 ```text
@@ -27,4 +29,4 @@ Players need `ProjectOT-v0.8.0-rc.2-Windows-x64.zip` and their own compatible ga
 
 Developers can extract the native source archive separately. Start with `BUILD.txt`. The Solo-Local and LAN receipts identify the two packaged native executables. The archive includes native build inputs and excludes the managed launcher source.
 
-Use `RELINK.txt` for alternate builds. The launcher checks the supplied digest when you opt into a local runtime. Both LAN stations should use the same runtime and selection. Launch normally to use the packaged runtime again. See `THIRD-PARTY-NOTICES.txt` and `licenses` in the distribution for component notices.
+Use `RELINK.txt` for alternate builds. The launcher checks the supplied digest when you opt into a local Runtime. Both LAN stations should use the same Runtime and selection. Launch normally to use the packaged Runtime again. See `THIRD-PARTY-NOTICES.txt` and `licenses` in the distribution for component notices.

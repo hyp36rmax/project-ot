@@ -1,29 +1,30 @@
 # Audio output, volume and speaker tests
 
-Open **Settings → Audio** and choose Solo or Local VS. Start at a comfortable listening level before testing speakers.
+Open **Settings → Audio**. Choose **Solo** or **Local VS** under **Session**. Fresh installs start at 100% Master Volume with Mute Off. Lower volume before testing speakers.
 
 ## Choose an output and level
 
-**System Default** follows the Windows default output for configuration and tests. A named output selects that device for the test path. Use **Master Volume** and **Mute** for the selected session's preferences; these do not change Windows system master volume.
+**System Default** follows Windows output for speaker tests. Choose a named **Output Device** to test a specific headset, TV or speaker system. **Master Volume** and **Mute** apply to your session. Windows master volume stays unchanged.
 
-With a controller, Confirm enters volume editing, Up/Down adjusts the level, and Confirm or Back finishes editing. Mouse and keyboard adjustment are also available.
-
-A fresh package starts at **100% Master Volume, Mute Off**. Explicit saved preferences remain respected. Volume and mute use the existing game-session audio policy, without extra amplification.
-
-**Current endpoint-routing limit:** named endpoint and Separate Audio configuration do not establish independent live-cabinet output routing. Local VS retains its qualified shared-output path. Speaker/channel routing and audible RC acceptance still need physical checks.
+With a controller, press Confirm on **Master Volume**, adjust with Up or Down, then press Confirm or Back. Mouse and keyboard controls work too.
 
 ## Speaker Test
 
-Choose an enabled left or right test and listen for the expected physical speaker. The chime is separate from gameplay sound and can run without a game. A test-only mute bypass does not unmute the game or Windows. Report test silence separately from gameplay silence.
-
-## Local VS and saved settings
-
-**Shared Audio** has common output/volume preferences. **Separate Audio** offers player-specific preferences where enabled, subject to the routing limit above. There are no independent music, announcer or weapon-effect controls.
-
-Valid changes save automatically for each mode; wait for the saved status. An unavailable saved output falls back to System Default. Recheck it after reconnecting devices. Use Restore Defaults for the current Audio settings when offered. Keep any load/save error message rather than deleting the configuration directory.
-
-See [Troubleshooting](troubleshooting.md) for silent output.
+Select **Test Left**, then **Test Right**. Listen for a chime on each side. Tests work without starting a game. A test can sound while gameplay stays muted.
 
 ![Solo audio with Master Volume at 100%, Mute Off and left and right speaker tests](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@e25d6970e1c4bb29c18d55d6292f501fe7c5af65/assets/rc2/guide-audio.png)
 
-**Solo: Speaker Test** lets you check left and right channels separately. This example uses System Default with Master Volume at 100% and Mute Off.
+## Local VS and saved settings
+
+Local VS uses one shared gameplay output. **Speaker Test Configuration** controls speaker checks.
+
+| Choice | What you can test |
+|---|---|
+| Shared | Left and right channels on one output |
+| Separate Saved Tests | Choose a test output and volume for each player. Check P1 and P2 separately. |
+
+![Separate Saved Tests with independent P1 and P2 test outputs and levels](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@a8d39d8f79327238f5b8c491ab2225aaf5430a69/assets/rc2/setup-audio-tests.png)
+
+Separate tests do not split live gameplay audio between two devices. If a saved device disconnects, check System Default. Reconnect your device, select it again and wait for settings to save. Use **Restore Defaults** to reset audio preferences.
+
+[Audio troubleshooting](troubleshooting.md#display-or-audio-looks-wrong) · [Player guides](README.md)

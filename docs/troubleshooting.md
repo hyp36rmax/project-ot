@@ -12,20 +12,35 @@ Check the required game/firmware revision and placement against the package inst
 
 ## Controller inputs are missing or cross players
 
-Open Controllers, confirm the player/profile, release inputs and reclaim a reconnected ambiguous device. Use Test Controls for both players. One physical device cannot belong to both. See [Controller Setup](controllers.md).
+Open **Settings → Controllers**, confirm the player/profile, release inputs and reclaim a reconnected ambiguous device. Use Test Controls for both players. One physical device cannot belong to both. See [Controller Setup](controllers.md).
 
 ## Display or audio looks wrong
 
-At Title, check monitor, aspect, quality and arrangement. Revert a wrong display plan and use a new session for saved launch changes. For silence, check application mute/volume and the Windows output; distinguish gameplay from the speaker test. See [Display](display.md) and [Audio](audio.md).
+| Symptom | Try this |
+|---|---|
+| Local VS Layout missing | Set **Session → Local VS**, **Display Mode → Single Display**, then choose 16:9 or 21:9 with Borderless Windowed or Desktop Fullscreen. [Layout examples](display.md#one-monitor) |
+| Wrong player on each monitor | Extend your Windows desktop. Use **Identify Displays**, then **Swap Displays**. Choose **Revert** if placement looks wrong. |
+| Picture looks squeezed or cropped | Check Aspect Ratio under **Display**. Check **Rendering Quality** under **Graphics** separately. Restart for launch-only changes. |
+| Speaker test works but gameplay stays silent | Check Master Volume, Mute and Windows output. Local VS uses one shared gameplay output. [Audio setup](audio.md) |
+
+## VMU or custom VR missing
+
+Open **Settings → Gameplay → Open Save Folder**. Check your card file or matching VMI/VMS pair. Choose **Refresh VMU Library** and assign your card before launching. Each LAN station uses **Player 1 VMU**. Choose [CUSTOM LOAD](multiplayer.md#load-a-custom-vr) again at character select.
+
+## Training overlay missing
+
+Resume combat first. Overlays stay hidden during setup and pause. Press **F4** to cycle back to Compact. In 2P Training, check your own side. Perform an attack to populate [frame data](training-and-arenas.md#read-your-inputs-and-frames).
 
 ## LAN stations cannot connect
 
 1. Confirm matching packages/data and the intended local network.
-2. Check the active Windows adapter, especially with Ethernet, Wi-Fi or a VPN together.
+2. Check **Network Settings → Discovery Visibility**. With multiple adapters, use the address on your shared LAN. Check USB Ethernet drivers if wired and wireless results differ.
 3. Confirm devices may communicate. Guest networks or wireless client/AP isolation can prevent it; router controls vary.
 4. Review permissions for this installed application while keeping Windows security enabled.
 5. Try [Direct Connect](lan-vs.md#direct-connect), or Ethernet on both PCs if Wi-Fi is inconsistent.
 
+If Network Check stalls or shows `0xB002`, cancel on both PCs and check [LAN compatibility](known-issues.md#lan-vs) before retrying.
+
 ## Reporting a problem
 
-Use the matching issue form with version, Windows version, mode, hardware, steps, expected/actual result and a short redacted error. Remove personal paths, station names, addresses and credentials. Never attach ROMs, BIOS, saves or complete private diagnostics/configuration folders. If cleanup stalls, retain the message before launching another copy.
+Press **F12** for [Feedback & Diagnostics](feedback.md). Use the matching issue form with version, Windows version, mode, hardware, steps, expected/actual result and a short redacted error. Remove personal paths, station names, addresses and credentials. Never attach ROMs, BIOS, saves or complete private diagnostics/configuration folders. If cleanup stalls, retain the message before launching another copy.

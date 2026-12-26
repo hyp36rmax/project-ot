@@ -1,41 +1,48 @@
 # LAN VS over Ethernet or Wi-Fi
 
-Use matching PROJECT OT packages and authorized game/firmware data on both stations. Claim the local controller as **Player 1 on each PC**, then configure its display and audio.
+**Wired Ethernet recommended for competitive play.** Wi-Fi supported. Connection quality depends on network hardware, adapter drivers and wireless conditions. Use matching RC2 builds and Runtime selections on both PCs.
 
-**Wired Ethernet is recommended. Wi-Fi is supported.** Automatic discovery depends on Windows settings, active adapters, wireless capabilities, router settings and whether connected devices may communicate. Stations can be on the same network without appearing automatically.
+## Before you connect
 
-## Candidate qualification
-
-### Physically Validated LAN Gameplay
-
-PROJECT OT's LAN implementation has been physically tested across seven different PC setups for station discovery. Multiple cross-PC matches were completed over Ethernet and Wi-Fi, including extended gameplay sessions.
-
-Automatic discovery, Match Board challenge/acceptance/readiness, and LAN controller ownership/focus were physically exercised; the controller/focus acceptance was **9/9 physical PASS**. Seven is the corrected count of different discovery setups, not simultaneously connected PCs, every possible pair/role assignment, or a claim that each setup completed every gameplay test.
-
-An intermittent `NETWORK ERROR` / `0xB002`, a previously observed Wi-Fi dropout, reversed-role testing and repeated reconnect/failure recovery remain open. Wired Ethernet is recommended. The accepted Ethernet session that ended intentionally was not a confirmed transport failure. Windows authorization and adapter/router-dependent discovery still matter.
-
-This development history is retained; it is not a repeated full physical cycle on the exact final corrected RC or a promise of universal reliability. See [validation history](validation-history.md).
+1. Connect both PCs to the same local network. Each needs its own [installation](getting-started.md).
+2. Claim **Player 1** on each PC. Under **Settings → Network**, enter your **Player 1 Name** and a distinct **Station Name**.
+3. Under **Settings → Gameplay**, assign your own **Player 1 VMU**. Each station keeps its local player and card when cabinet roles change. Enable [hidden VRs](gameplay.md#unlock-hidden-characters) on both PCs for matching access.
+4. Open **Settings → Display** for **Player Name** and **Network Ping**. Both default to Off.
 
 ## Match Board
 
-1. Select **LAN VS** from Title. Discovery starts on entry.
-2. Select **Join** to make your station available for invitations.
-3. Select an available opponent. A mouse click highlights; double-click, keyboard Enter or controller Confirm challenges. Selecting an opponent also joins the board if needed.
-4. The other player chooses **Accept**, then both choose **Ready**.
+Choose **LAN VS** directly from Title. Discovery starts on entry.
 
-Busy or incompatible stations cannot be challenged. Expired entries disappear. Open **Network Settings** from Match Board or **Settings → Network** from Title. **Player 1 Name** identifies your player. **Station Name** identifies your PC.
+![Match Board before another station joins, with Join highlighted](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@a8d39d8f79327238f5b8c491ab2225aaf5430a69/assets/rc2/setup-match-board.png)
+
+**Before another station appears:** Choose **Join** to receive invitations. If needed, open **Network Settings** and check **Discovery Visibility**.
 
 ![Network Settings with Discovery Visibility turned on](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@e25d6970e1c4bb29c18d55d6292f501fe7c5af65/assets/rc2/guide-lan-vs.png)
 
-**Discovery Visibility: On** lets other players find your station on LAN.
+1. Select an available opponent. Press **Enter** or controller Confirm to challenge. With a mouse, click once to highlight and double-click to challenge.
+2. Your opponent chooses **Accept**. Both players choose **Ready**.
+3. Follow arcade prompts. For a saved VR, choose [CUSTOM LOAD](multiplayer.md#load-a-custom-vr). For stage shortcuts, see [secret arena inputs](training-and-arenas.md#secret-arena-inputs).
+
+Challenging an available opponent also joins the board. Busy or incompatible stations cannot accept challenges.
 
 ## Direct Connect
 
-If discovery misses the other station, use Direct Connect where available. One PC selects **Host** and leaves the waiting screen open. On the other, choose **IP**, enter the host's local address, **Save**, then **Join**. The host still accepts and both players choose Ready.
+If discovery misses your opponent, open **Direct Connect** on both PCs.
+
+![Direct Connect with Host, Join and IP options](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@a8d39d8f79327238f5b8c491ab2225aaf5430a69/assets/rc2/setup-direct-connect.png)
+
+| Host PC | Joining PC |
+|---|---|
+| Choose **Host**. Share your LAN address with your opponent and leave the waiting screen open. | Choose **IP**, enter the host's LAN address, choose **Save**, then **Join**. |
+
+Host accepts the invitation. Both players choose **Ready**. Direct Connect still requires compatible installations and [Windows network access](network-access.md).
+
+## During combat
+
+Press **F6** to cycle aspect ratio on your own PC. Your opponent keeps their own view. **Network Ping** shows round-trip time in milliseconds when a valid measurement exists. [Player names and ping](multiplayer.md#player-name-and-network-ping) · [LAN combat example](../README.md#lan-vs-local-network-multiplayer)
 
 ## Finish a session
 
-Linked gameplay can continue while the Experience menu is open. Confirm **Return to Title** to stop the match; the Match Board workflow returns there after cleanup. Use Back to leave the board, then confirm Exit at Title.
+Linked gameplay can continue while a menu stays open. Coordinate with your opponent. Choose **Return to Menu → Return to Title** to end play. After cleanup, use **Back** on Match Board to leave LAN VS.
 
-For an empty board or inconsistent wireless connection, follow [Troubleshooting](troubleshooting.md#lan-stations-cannot-connect). Direct Connect does not bypass compatibility or Windows permissions. See [Windows network access](network-access.md). Current package limits are in [Known Issues](known-issues.md#lan-vs).
-
+[Connection troubleshooting](troubleshooting.md#lan-stations-cannot-connect) · [Compatibility](known-issues.md#lan-vs) · [RC1 validation history](validation-history.md)

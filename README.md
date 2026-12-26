@@ -63,9 +63,9 @@ Play NAOMI 5.66 with original movement, weapons, combat mechanics and linked com
 
 ### Unified Experience
 
-A dedicated runtime and Experience framework bring original NAOMI 5.66 gameplay to Windows.
+A dedicated Runtime and Experience framework bring original NAOMI 5.66 gameplay to Windows.
 
-Configure controllers, displays and audio in one place. Launch Solo, Local VS or LAN VS from one application.
+Configure controllers, displays and audio in one place. Choose Solo, Local VS, LAN VS or Training from Title.
 
 ### Solo
 
@@ -79,7 +79,7 @@ Claim a controller at startup, pick your Virtuaroid (VR) and take on CPU opponen
 
 Still playing with Saturn or Dreamcast Twin-Sticks? RC2 adds dedicated Reflex Adapt profiles for both, plus Dreamcast, Saturn and Saturn 3D pads.
 
-In **Controllers**, choose Game Pad or Twin-Stick for each player. Mix controllers or use two matching sets.
+In **Settings → Controllers**, choose **Gamepad** or **Twin Sticks** for each player. Mix controllers or use two matching sets.
 
 Assign controllers, map buttons, calibrate analog sticks and test inputs directly in PROJECT OT.
 
@@ -95,14 +95,14 @@ Assign controllers, map buttons, calibrate analog sticks and test inputs directl
 
 Raphnet uses one profile for both Saturn pads. Reflex Adapt gives each pad its own layout. Use XInput mode for Reflex Adapt Twin-Sticks.
 
-**Dreamcast pad tip** — Reflex Adapt uses D-pad movement and analog turning. Raphnet uses analog movement and D-pad left/right for turning.
+**Dreamcast pad tip:** Reflex Adapt uses D-pad movement and analog turning. Raphnet uses analog movement and D-pad left/right for turning.
 
 #### Modern gamepads and arcade hardware
 
 | Profile | How it plays |
 |---|---|
-| Game Pad (Twin-Stick) | Use both analog sticks like arcade levers. |
-| Game Pad (Traditional) | For D-pad movement, assign ↑ ↓ ← → to Move Up, Down, Left and Right. Bind up to two inputs per action. |
+| Arcade Gamepad (Twin-Stick) | Use both analog sticks like arcade levers. |
+| Console Gamepad (Traditional) | For D-pad movement, assign ↑ ↓ ← → to Move Up, Down, Left and Right. Bind up to two inputs per action. |
 | HORI EX Twin-Stick | Tap Back or Start for Special. Hold A with your left lever during intros for Quick Message. |
 | TANITA Twin-Stick | Tap Square or Start for Special. Hold Select with your left lever during intros for Quick Message. |
 | Custom / Brook / PCB Twin-Stick | Check right-lever directions on boards using face buttons. |
@@ -117,13 +117,13 @@ Hardware testing covered all supported controllers across multiple configuration
 
 Play linked cabinet matches on one Windows PC.
 
-**Single display** — Play side by side or stack P1 above P2. Each player gets independent controls and a separate view.
+**Single Display:** At 16:9 or 21:9, choose **Stacked Hor+** or **Side by Side Vert+**. Each player gets independent controls and a separate view.
 
 ![Local VS with P1 above P2](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@765f9192abbd1eb33eac36ebbe25d03b9c1e1537/assets/rc2/local-stacked-combat.jpg)
 
 <!-- VIDEO SLOT: Local VS -->
 
-**Dual Display VS** — Give each player a dedicated monitor with independent display settings. Face two screens toward each other for head-to-head play.
+**Dual Display VS:** Give each player a dedicated monitor with independent display settings. Face two screens toward each other for head-to-head play.
 
 Share an ultrawide screen or use separate monitors to recreate a two-cabinet arcade setup.
 
@@ -135,7 +135,7 @@ Build a dedicated twin-cabinet setup with modern PC hardware.
 
 Arcade Cabinet Mode keeps two persistent NAOMI cabinet environments, each with independent controls and a separate display.
 
-Run both cabinets from one PROJECT OT installation.
+Turn on **Settings → Gameplay → Arcade Cabinet Mode** to keep both cabinets running between matches.
 
 ### LAN VS: Local Network Multiplayer
 
@@ -153,20 +153,18 @@ Each PC uses its own Player 1 name and VMU, regardless of who hosts. Press F6 du
 
 ### Modern Displays
 
-Keep original arcade framing or use Hor+ for a wider horizontal field of view.
+Choose **Settings → Display → Session → Local VS**. Under **Single Display**, open **Arrangement & Fit** and set **Aspect Ratio**.
 
-| Aspect Ratio | Presentation |
+| Shared screen | Local VS layout |
 |---|---|
-| 4:3 | Original Arcade |
-| 16:9 | Widescreen |
-| 21:9 | Ultrawide |
-| 32:9 | Super Ultrawide |
+| 4:3 | Stacked: P1 above P2 |
+| 16:9 | Stacked Hor+ or Side by Side Vert+ |
+| 21:9 | Stacked Hor+ or Side by Side Vert+ |
+| 32:9 | Side by side: two 16:9 views |
 
-Choose Original 480p, Performance 720p, High 1080p, Ultra 1440p or 4K 2160p.
+Hor+ shows more scenery to either side. Vert+ shows more above and below your VR. Choose **Borderless Windowed** or **Desktop Fullscreen** for selectable layouts. For two monitors, choose **Dual Display VS** and set each player's aspect ratio separately.
 
-PROJECT OT adjusts rendering, projection and object visibility so Hor+ shows more scenery without stretching a 4:3 picture.
-
-Vert+ shows more above and below your VR in supported layouts.
+[Compare layouts and monitor assignments](docs/display.md#single-display-and-dual-display-vs) · [Rendering Quality and VSync](docs/display.md#graphics)
 
 | Network · player names | Display · gameplay overlays |
 |---|---|
@@ -224,7 +222,7 @@ Open **VR Moves** for special moves and cancels unique to your Virtuaroid. **Bas
 
 ### Secret Virtuaroids
 
-For Solo and Local VS, set **Settings → Gameplay → Unlock Hidden Characters** to **On** before starting a session. At character select, hold both Turbos through confirmation.
+For Solo, Local VS and LAN VS, turn on **Settings → Gameplay → Unlock Hidden Characters** before play. For LAN VS, enable it on both PCs. At character select, hold both Turbos through confirmation.
 
 | Virtuaroid | Highlight | Hold | Confirm |
 |---|---|---|---|
@@ -232,13 +230,13 @@ For Solo and Local VS, set **Settings → Gameplay → Unlock Hidden Characters*
 | Prototype Temjin | Temjin | Left Turbo + Right Turbo | Press a weapon button |
 | Prototype Raiden | Raiden | Left Turbo + Right Turbo | Press a weapon button |
 
-Release both Turbos before confirming to select standard Temjin or Raiden. In Training, choose AJIM or either prototype directly as your opponent.
+Release both Turbos before confirming to select standard Temjin or Raiden. In CPU Training, choose AJIM or either prototype directly as your opponent.
 
 ![Prototype Temjin at Distorted Shrine](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@765f9192abbd1eb33eac36ebbe25d03b9c1e1537/assets/rc2/prototype-temjin.png)
 
 ### Secret Arenas
 
-In **Training**, select an arena by name. In **Local VS or LAN VS**, highlight a stage, hold Left or Right Turbo as shown below and press Start once.
+In **CPU Training**, select an arena by name. In **2P Training**, choose your stage in-game. In **Local VS or LAN VS**, highlight a stage, hold Left or Right Turbo as shown below and press Start once.
 
 | Arena | Highlight | Hold | Press |
 |---|---|---|---|
@@ -261,7 +259,7 @@ Short pre-RC2 combat tests showed a **2.20 ms (21%)** drop in software input tim
 
 ![Local VS software timing comparison. Median input time fell from 10.59 to 8.39 ms and P95 frame interval from 28.55 to 19.20 ms.](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@765f9192abbd1eb33eac36ebbe25d03b9c1e1537/assets/rc2/local-vs-timing.png)
 
-Tests used synthetic inputs and different input paths. Results cover software timing only, excluding physical button-to-screen latency. [Compare runtimes and review test conditions](RELEASE-NOTES.md#what-changed-during-combat).
+Tests used synthetic inputs and different input paths. Results cover software timing only, excluding physical button-to-screen latency. [Compare Runtimes and review test conditions](RELEASE-NOTES.md#what-changed-during-combat).
 
 ## Screenshots & Gameplay
 
@@ -271,7 +269,7 @@ Tests used synthetic inputs and different input paths. Results cover software ti
 | **LAN VS: Distorted Shrine** | **LAN VS: Tangram Zero Orbit** |
 | ![Close-range hit at Distorted Shrine from P1's view](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@362098c2b1398e13de38a4838c160be2feae1245/assets/rc2/lan-shrine-impact.png) | ![P2 firing across Tangram Zero Orbit in zero gravity](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@362098c2b1398e13de38a4838c160be2feae1245/assets/rc2/lan-orbit-crossfire.png) |
 
-See [player guides](docs/README.md) for Settings, Link Play and Match Board captures.
+See [display layouts](docs/display.md), [Match Board](docs/lan-vs.md#match-board) and [Training controls](docs/training-and-arenas.md).
 
 ## Frequently Asked Questions
 
@@ -281,7 +279,7 @@ PROJECT OT lets you play *Virtual-On: Oratorio Tangram M.S.B.S. Ver. 5.66* on Wi
 
 ### Does PROJECT OT remake Virtual-On?
 
-No. PROJECT OT runs original NAOMI arcade software through a dedicated runtime and adds controller, display and multiplayer options.
+No. PROJECT OT runs original NAOMI arcade software through a dedicated Runtime and adds controller, display and multiplayer options.
 
 ### Does PROJECT OT change arcade gameplay timing?
 
@@ -313,7 +311,7 @@ Yes. Supported layouts include original 4:3, widescreen 16:9, ultrawide 21:9 and
 
 ### Does LAN VS work over Wi-Fi?
 
-Yes. RC1 testing included completed matches and extended sessions over Wi-Fi and Ethernet. **Wired Ethernet recommended.** RC1 records include a Wi-Fi dropout, intermittent `0xB002` errors and recovery issues. See [LAN guide](docs/lan-vs.md) and [known issues](docs/known-issues.md#lan-vs).
+Yes. **Wired Ethernet recommended for competitive play.** Wi-Fi performance depends on network hardware, adapter drivers and wireless conditions. [LAN setup](docs/lan-vs.md) · [Connection troubleshooting](docs/troubleshooting.md#lan-stations-cannot-connect)
 
 ### Does RC2 support online play?
 
@@ -341,7 +339,7 @@ Enable **Unlock Hidden Characters** in Gameplay settings. Follow [character sele
 
 ### How do players unlock secret arenas?
 
-In VS, highlight Random or Floating Carrier and use [arena inputs](#secret-arenas). In Training, choose a stage directly.
+In VS, highlight Random or Floating Carrier and use [arena inputs](#secret-arenas). In CPU Training, choose a stage directly.
 
 ### Does PROJECT OT include game files?
 
@@ -349,11 +347,11 @@ No. Supply your own legally obtained game and firmware.
 
 ### Which parts of PROJECT OT include source code?
 
-PROJECT OT publishes corrected Flycast-derived runtime source. C# Experience launcher source remains private. Separate repositories don’t settle launcher source obligations, installation requirements or proposed recipient terms. See [Runtime Source & Licensing](#runtime-source--licensing).
+PROJECT OT publishes corrected Flycast-derived Runtime source. C# Experience launcher source remains private. Separate repositories don’t settle launcher source obligations, installation requirements or proposed recipient terms. See [Runtime Source & Licensing](#runtime-source--licensing).
 
 ## Runtime Source & Licensing
 
-[Archived RC1 release notes - validation, known limitations, runtime source and licensing](RELEASE-NOTES-v0.5.0-rc.1.md)
+[Archived RC1 release notes: validation, known limitations, Runtime source and licensing](RELEASE-NOTES-v0.5.0-rc.1.md)
 
 ## Behind PROJECT OT
 

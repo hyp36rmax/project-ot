@@ -1,22 +1,16 @@
 # Solo gameplay
 
-Solo runs the original *Virtual-On: Oratorio Tangram M.S.B.S. Ver. 5.66* arcade game for one player.
-
 ## Start playing
 
-1. At Title, open **Settings → Controllers** and [claim and test Player 1](controllers.md). A compatible controller or P1 keyboard fallback can be used.
-2. Review [Display](display.md) and [Audio](audio.md).
-3. Return to Title and choose **Solo**.
-4. Once the game is active, use a short **Start** press to enter the arcade game's flow. Keyboard Enter supplies the arcade Start input.
+1. Hold **Start** at Title, release and tap again when prompted. Check P1 under **Settings → Controllers → Test Controls**. Keyboard fallback also works for P1.
+2. Choose [difficulty and round rules](gameplay.md). Assign **Player 1 VMU** for a custom VR or enable [hidden characters](../README.md#secret-virtuaroids).
+3. Review **Settings → Display → Session → Solo** and [Audio](audio.md). Choose **Solo** directly from Title.
+4. Tap **Start** at the arcade prompt, or press **Enter** on keyboard. For a saved VR, choose [CUSTOM LOAD](multiplayer.md#load-a-custom-vr) at character select.
 
-Keep the short arcade Start input separate from the controller's longer menu gesture. Follow the game's own prompts as you play.
+Press **F6** to cycle aspect ratio during gameplay. **F9** cycles VMU views.
 
 ## Open the menu or leave
 
-Keyboard **ESC** opens the Experience menu. Use **Resume** to return to the same session, **Controllers** to adjust assignment, or **Return to Title** to finish. Release held inputs before resuming.
+Press **Esc**. Choose **Resume**, **Command Guide** or **Settings**. Release held inputs before resuming.
 
-Read the displayed status to see whether gameplay is paused or continues behind the menu. Opening a menu alone is not a pause guarantee.
-
-Return to Title asks for confirmation, with **Stay** selected first. Stay keeps the session; confirming Return to Title ends it. At Title, choose **Exit** and confirm to close PROJECT OT.
-
-If startup or shutdown stalls, keep the visible message and use [Troubleshooting](troubleshooting.md) before launching another copy.
+To finish, choose **Return to Menu**, then **Return to Title**. **Stay** keeps your session open. At Title, choose **Exit** and confirm. If shutdown stalls, keep any error message and check [Troubleshooting](troubleshooting.md) before launching another copy.

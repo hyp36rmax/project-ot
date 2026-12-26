@@ -1,10 +1,19 @@
 # Training and secret arenas
 
-[Overview](../README.md) · [Multiplayer](multiplayer.md)
+Choose **Training** at Title. Set **Training Partner**, review Round Timer, armor and Weapon Gauges, then choose **Start Training**.
+
+| CPU Training | 2P Training |
+|---|---|
+| ![Training Setup with CPU opponent, stage and behavior controls](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@a8d39d8f79327238f5b8c491ab2225aaf5430a69/assets/rc2/setup-training-cpu.png) | ![Training Setup with Player 2 selected and original VR and stage selection](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@a8d39d8f79327238f5b8c491ab2225aaf5430a69/assets/rc2/setup-training-p2.png) |
+| Choose CPU Opponent, Stage and CPU Behavior in setup. Pick your own VR in-game. | Choose **Player 2**. Both players use their assigned controllers and select VRs and stage in-game. |
+
+For custom VRs, [assign VMUs](gameplay.md#assign-a-vmu) before launch. Use separate cards for two players.
 
 ## Practice a move
 
-Open the Command Guide and select a VR. **Basic Moves** covers shared inputs. **VR Moves** groups special moves and VR-specific cancels. **Advanced Techniques** covers shared techniques. **Glossary** explains directional arrows, weapons and timing.
+Press **Esc**, open **Command Guide** and choose a VR. **Basic Moves** covers shared inputs. **VR Moves** groups special moves and VR-specific cancels. **Advanced Techniques** covers shared techniques. **Glossary** explains directional arrows, weapons and timing.
+
+![Command Guide glossary with weapon and turbo abbreviations](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@a8d39d8f79327238f5b8c491ab2225aaf5430a69/assets/rc2/setup-glossary.png)
 
 | Input | Meaning |
 |---|---|
@@ -14,28 +23,42 @@ Open the Command Guide and select a VR. **Basic Moves** covers shared inputs. **
 | ↑ ↓ ← → | Move the indicated lever in the arrow direction |
 | + | Press together |
 
-Start a one- or two-player training match. Overlays appear when play begins. F4 cycles through the available views and Off. Press it again to return to Compact.
+## Read your inputs and frames
 
-- **Input History** shows the order of presses and releases.
-- **Input Rhythm** shows the spacing between inputs. Choose a technique to practice its sequence.
-- **Frame Data** summarizes startup, active and recovery frames. The Frame Meter shows their order and the cancel window for the selected follow-up.
-- **Recording and playback** lets you repeat a situation and adjust the timing of your response.
+Overlays appear when combat begins. In 2P Training, watch your own side. Press **F4** to cycle views through Off. Press again for Compact. Open **Esc → Training → Training Data** to inspect a move.
+
+| Tool | What to check |
+|---|---|
+| Input History | Direction changes, button presses and releases, newest first |
+| Input Rhythm | Frame spacing between inputs. Choose a technique to practice its sequence. |
+| Frame Data | Startup before an attack, Active when it can hit or fire, Recovery before control returns |
+| Frame Meter | Read Startup in green, Active in red and Recovery in blue. Adjust **Frame Range** to zoom in or out. |
+| Cancel Meter | Under **Frame Meter**, turn on **Show Cancel Window** and choose **Cancel Into**. Look for when that follow-up can interrupt recovery. |
 
 ## Record a two-player drill
 
-1. Pause during combat and open Training → Record & Playback.
-2. Pick one of the six shared slots. Set Record From to Player 1 or Player 2, then start recording.
-3. Perform the move on that controller. Pause and stop recording. Use another slot to keep the first take.
-4. Choose Once to replay the move, Loop to repeat it, or Random to vary the drill. Random draws from recordings for the same player. Record two different moves for that player to see the variation.
-5. Control the other player during playback. Stop playback to return both controllers to live play.
+Press **Esc → Training** during combat. Find **Record & Playback** on the right.
 
-Recordings are temporary. Resetting the round or leaving Training can clear them.
+![CPU Training controls with six recording slots, Record From and Playback Mode](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@a8d39d8f79327238f5b8c491ab2225aaf5430a69/assets/rc2/setup-recording.png)
 
-Use the meter on the side you are controlling. A cancel can allow a specific follow-up before ordinary recovery ends. An input interval and a move’s active duration measure different things.
+**CPU Training example:** Record From offers Player or CPU. With **Player 2** as Training Partner, choose Player 1 or Player 2.
+
+1. Choose one of six shared slots. Pick **Record From**, then **Record**.
+2. Perform a move on that player's controller. Reopen Training and choose **Stop Recording**. Pick another slot for your next take.
+3. Set **Playback Mode**, then choose **Play**. Control the other player during playback.
+4. Choose **Stop Playback** to restore live control.
+
+| Playback Mode | Practice |
+|---|---|
+| Once | Replay a single take and check your response. |
+| Loop | Repeat a dash attack while you practice a punish. |
+| Random | Record two different attacks from one player in separate slots. React to a random take from that player. |
+
+Recordings are temporary. Resetting a round or leaving Training can clear them.
 
 ## Secret arena inputs
 
-In Training, use direct arena selection. In Local VS or LAN VS, the player choosing the stage highlights the indicated entry, holds the specified Turbo and presses Start once.
+In CPU Training, choose **Stage** by name. In 2P Training, use in-game stage selection. In Local VS or LAN VS, highlight the entry below, hold the indicated Turbo and press Start once.
 
 | Highlight | Hold | Press | Arena |
 |---|---|---|---|

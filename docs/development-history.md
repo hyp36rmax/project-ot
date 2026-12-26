@@ -264,7 +264,7 @@ Knowing when to abandon an approach became just as important as discovering one.
 
 Short Local VS combat comparisons provided an opportunity to measure development progress against our original Runtime foundation.
 
-![PROJECT OT Local VS performance comparison](../assets/journals/development/project-ot-local-vs-performance-comparison-320.png)
+![PROJECT OT Local VS performance comparison](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/development/project-ot-local-vs-performance-comparison-320.png)
 
 | Local VS measurement | Flycast 2.7 | Flycast Lean VOOT | Improvement |
 |---|---:|---:|---:|
@@ -294,7 +294,7 @@ A frozen timer and adjustable armor provide a useful foundation, but Virtual-On 
 
 Building Training Mode quickly became one of our most ambitious research and development efforts.
 
-![Training: player overlays](../assets/journals/development/training-player-overlays-274.png)
+![Training: player overlays](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/development/training-player-overlays-274.png)
 
 ### Understanding What's Happening
 
@@ -344,7 +344,7 @@ Exploring matchups, testing weapon interactions, practicing advanced cancels and
 
 Building upon our Local VS foundation, both players have access to independent training tools.
 
-![Two-player Training](../assets/journals/development/two-player-training-278.png)
+![Two-player Training](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/development/two-player-training-278.png)
 
 Independent armor settings, adjustable weapon gauges, frozen timers and removal of low-energy audio warnings create a more comfortable environment for extended training sessions.
 
@@ -405,11 +405,11 @@ Command Guide eventually developed around four categories.
 | Advanced Techniques | Shared movement, attack and cancellation techniques |
 | Glossary | Weapon notation, directional inputs, terminology and frame data |
 
-![Command Guide](../assets/journals/development/command-guide-286.png)
+![Command Guide](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/development/command-guide-286.png)
 
-![Command Guide](../assets/journals/development/command-guide-282.png)
+![Command Guide](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/development/command-guide-282.png)
 
-![Command Guide](../assets/journals/development/command-guide-347.png)
+![Command Guide](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/development/command-guide-347.png)
 
 Directional arrows replaced numeric movement notation. Familiar weapon abbreviations remained consistent with Virtual-On community terminology.
 
@@ -445,7 +445,7 @@ Bringing additional arenas into linked gameplay introduced another requirement. 
 
 Secret button combinations provided a way to access additional environments while preserving familiar stage selection behavior.
 
-![Distorted Shrine](../assets/journals/development/distorted-shrine-298.png)
+![Distorted Shrine](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/development/distorted-shrine-298.png)
 
 ### Tangram Zero Orbit
 
@@ -463,7 +463,7 @@ Movement synchronization became a more meaningful measurement. Both cabinets suc
 
 Understanding individual arena characteristics proved just as important as gaining access.
 
-![Tangram Zero Orbit](../assets/journals/development/tangram-zero-orbit-313.png)
+![Tangram Zero Orbit](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/development/tangram-zero-orbit-313.png)
 
 ### Space Carrier: From an Unfinished Environment to an Orbital Arena
 
@@ -485,7 +485,7 @@ Preserving existing functionality remained a priority throughout development.
 
 Space Carrier represents an interpretation of incomplete stage data. Its development shouldn't be mistaken for recovering an officially finished SEGA arena.
 
-![Space Carrier](../assets/journals/development/space-carrier-307.png)
+![Space Carrier](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/development/space-carrier-307.png)
 
 ### Training Grid: More Than a Visual Restoration
 
@@ -513,7 +513,7 @@ Returning Training Grid to smaller floor proportions, correcting world boundarie
 
 Successful gameplay validation became one of our most satisfying arena milestones.
 
-![Training Grid](../assets/journals/development/training-grid-316.png)
+![Training Grid](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/development/training-grid-316.png)
 
 ### Bringing Everything Together
 
@@ -560,11 +560,11 @@ RC2 provides optional hidden character access while retaining secret selection c
 | Prototype Temjin | Highlight Temjin, hold both Turbos and press a weapon button |
 | Prototype Raiden | Highlight Raiden, hold both Turbos and press a weapon button |
 
-![Hidden Virtuaroids](../assets/journals/development/hidden-virtuaroids-302.png)
+![Hidden Virtuaroids](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/development/hidden-virtuaroids-302.png)
 
-![Hidden Virtuaroids](../assets/journals/development/hidden-virtuaroids-304.png)
+![Hidden Virtuaroids](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/development/hidden-virtuaroids-304.png)
 
-![Hidden Virtuaroids](../assets/journals/development/hidden-virtuaroids-309.png)
+![Hidden Virtuaroids](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/development/hidden-virtuaroids-309.png)
 
 Availability also needed to remain consistent across linked gameplay.
 
@@ -601,13 +601,13 @@ Development eventually expanded to accommodate several configurations.
 | Super Ultrawide | Two widescreen views sharing one display |
 | Arcade Cabinet Mode | Dedicated arcade installations |
 
-![Local VS layouts](../assets/journals/development/local-vs-layouts-232.png)
+![Local VS layouts](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/development/local-vs-layouts-232.png)
 
-![Local VS layouts](../assets/journals/development/local-vs-layouts-225.png)
+![Local VS layouts](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/development/local-vs-layouts-225.png)
 
-![Local VS layouts](../assets/journals/development/local-vs-layouts-322.png)
+![Local VS layouts](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/development/local-vs-layouts-322.png)
 
-![Local VS layouts](../assets/journals/development/local-vs-layouts-323.png)
+![Local VS layouts](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/development/local-vs-layouts-323.png)
 
 Flexibility became important.
 
@@ -633,7 +633,7 @@ Another involved differences between network adapters and connection configurati
 
 Having several physical PCs available for development made a considerable difference. Reproducing these situations across actual hardware provided information difficult to obtain through automated sessions alone.
 
-![Match Board](../assets/journals/development/match-board-331.png)
+![Match Board](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/development/match-board-331.png)
 
 Successfully connecting two computers was only part of our challenge.
 
@@ -691,15 +691,15 @@ Settings should be approachable, navigation should feel consistent and common ad
 
 Even small details, such as instant keyboard pause response, contextual setting descriptions and consistent overlay positioning, contribute to a more polished experience.
 
-![Title and options](../assets/journals/development/title-and-options-388.png)
+![Title and options](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/development/title-and-options-388.png)
 
-![Title and options](../assets/journals/development/title-and-options-327.png)
+![Title and options](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/development/title-and-options-327.png)
 
-![Title and options](../assets/journals/development/title-and-options-326.png)
+![Title and options](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/development/title-and-options-326.png)
 
-![Title and options](../assets/journals/development/title-and-options-348.png)
+![Title and options](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/development/title-and-options-348.png)
 
-![Title and options](../assets/journals/development/title-and-options-325.png)
+![Title and options](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/development/title-and-options-325.png)
 
 ### Twin-Sticks Come First
 
@@ -749,11 +749,11 @@ Assigning universal shortcuts without considering those configurations could int
 
 Small differences in hardware can have a considerable impact on actual gameplay.
 
-![Controller configuration](../assets/journals/development/controller-configuration-380.png)
+![Controller configuration](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/development/controller-configuration-380.png)
 
-![Controller configuration](../assets/journals/development/controller-configuration-356.png)
+![Controller configuration](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/development/controller-configuration-356.png)
 
-![Controller configuration](../assets/journals/development/controller-configuration-353.png)
+![Controller configuration](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/development/controller-configuration-353.png)
 
 Traditional D-pad controls, modern gamepads and keyboards also provide accessible alternatives for newcomers without dedicated hardware.
 
@@ -805,7 +805,7 @@ Two-player Training expanded those requirements further. Each player needed acce
 
 Seeing two custom emblems appear simultaneously across linked gameplay views brought another familiar part of Virtual-On back to life.
 
-![Independent VMU emblems during two-player Training](../assets/journals/development/independent-vmu-emblems-during-two-player-training-378.png)
+![Independent VMU emblems during two-player Training](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/development/independent-vmu-emblems-during-two-player-training-378.png)
 
 ### Taking Customization Across a Network
 
@@ -847,7 +847,7 @@ Someone watching a match should immediately recognize who's playing.
 
 Local VS supports independent player handles regardless of physical controller assignments. LAN VS uses each station's configured player identity.
 
-![Local VS player names](../assets/journals/development/local-vs-player-names-236.png)
+![Local VS player names](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/development/local-vs-player-names-236.png)
 
 ### Competitive Presentation
 
@@ -863,7 +863,7 @@ Everything needed to remain optional.
 
 Players wanting original arcade presentation can leave additional information disabled. Tournament organizers, streamers and players recording matches can enable individual elements as needed.
 
-![LAN VS name and latency](../assets/journals/development/lan-vs-name-and-latency-253.png)
+![LAN VS name and latency](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/development/lan-vs-name-and-latency-253.png)
 
 Small details become particularly important when someone else picks up a controller.
 
@@ -893,9 +893,9 @@ Much of PROJECT OT's direction has been shaped by actually playing Virtual-On.
 
 Experiencing problems firsthand, investigating unexpected behavior and developing solutions based on real player needs.
 
-![RC2 release](../assets/journals/development/rc2-release-383.png)
+![RC2 release](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/development/rc2-release-383.png)
 
-![RC2 release](../assets/journals/development/rc2-release-227.png)
+![RC2 release](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/development/rc2-release-227.png)
 
 ### A Personal Milestone
 

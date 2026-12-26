@@ -137,7 +137,7 @@ Optimizations considered relatively minor during Solo gameplay can become consid
 
 ## Identifying avoidable work
 
-![Historical component studies](../assets/journals/engineering/01-components.png)
+![Historical component studies](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/engineering/01-components.png)
 
 Early profiling isolated several areas consuming unnecessary host resources.
 
@@ -265,7 +265,7 @@ Earlier sampled controller acquisition operated considerably below our gameplay 
 
 ### Measured improvements
 
-![Earlier and optimized polling](../assets/journals/engineering/02-polling.png)
+![Earlier and optimized polling](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/engineering/02-polling.png)
 
 | Metric | Improvement |
 |---|---:|
@@ -344,7 +344,7 @@ Local VS provided our primary comparative workload.
 
 ## Published RC2 performance comparison
 
-![PROJECT OT RC2 combat performance](../assets/journals/development/project-ot-local-vs-performance-comparison-320.png)
+![PROJECT OT RC2 combat performance](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/development/project-ot-local-vs-performance-comparison-320.png)
 
 | Measurement | Flycast 2.7 | Flycast Lean VOOT | Improvement |
 |---|---:|---:|---:|
@@ -434,7 +434,7 @@ Two systems can report approximately 60 FPS while delivering individual frames a
 
 ## Discovering delayed frame presentation
 
-![Illustrative frame queue](../assets/journals/engineering/03-presentation.png)
+![Illustrative frame queue](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/engineering/03-presentation.png)
 
 During development, investigation extended beyond game execution into what happened after rendering completed.
 
@@ -595,7 +595,7 @@ Repeated firing intervals describe weapon behavior. Recovery requires understand
 
 ## Frame Meter
 
-![Frame Meter: RC2 Walking RW](../assets/journals/engineering/04-frame-meter.png)
+![Frame Meter: RC2 Walking RW](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/engineering/04-frame-meter.png)
 
 RC2 presents familiar color-coded action phases.
 
@@ -612,7 +612,7 @@ Frame Range adjustments allow players to inspect shorter or longer periods of ga
 
 Compact Frame Data provides immediate access to Startup, Active and Recovery. Frame Meter visualizes timing alongside applicable cancellation opportunities.
 
-![RC2 Training Data configuration](../assets/journals/engineering/rc2-training-data-configuration-375.png)
+![RC2 Training Data configuration](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/engineering/rc2-training-data-configuration-375.png)
 
 ## Recovery and cancellation research
 
@@ -640,7 +640,7 @@ Raiden's weapon transitions presented one particularly demanding timing challeng
 
 ## Independent two-player Training
 
-![Independent two-player Training meters](../assets/journals/engineering/independent-two-player-training-meters-376.jpg)
+![Independent two-player Training meters](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/engineering/independent-two-player-training-meters-376.jpg)
 
 Each cabinet maintains independent player observations.
 
@@ -699,13 +699,13 @@ Each cabinet maintains individual execution, rendering, controller ownership and
 
 **Side by Side Vert+** accommodates narrower viewports by expanding vertical visibility.
 
-![RC2 Side by Side Vert+ Local VS](../assets/journals/engineering/rc2-side-by-side-vert-local-vs-368.jpg)
+![RC2 Side by Side Vert+ Local VS](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/engineering/rc2-side-by-side-vert-local-vs-368.jpg)
 
 ### Dual Display VS
 
-![Dual Display: Raiden](../assets/journals/development/local-vs-layouts-322.png)
+![Dual Display: Raiden](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/development/local-vs-layouts-322.png)
 
-![Dual Display: Temjin](../assets/journals/development/local-vs-layouts-323.png)
+![Dual Display: Temjin](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/development/local-vs-layouts-323.png)
 
 Dedicated displays provide each player with an independent gameplay presentation.
 
@@ -731,7 +731,7 @@ flowchart TD
     I --> J["Linked Combat"]
 ```
 
-![PROJECT OT populated Match Board](../assets/journals/development/match-board-331.png)
+![PROJECT OT populated Match Board](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/development/match-board-331.png)
 
 ## Network initialization research
 
@@ -770,7 +770,7 @@ Matching game and Runtime configurations remain important for compatibility. Pla
 
 ## Player Name and Network Ping
 
-![Player Identity](../assets/journals/engineering/player-identity-371.png)
+![Player Identity](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/engineering/player-identity-371.png)
 
 Player identity and network station identity serve different purposes.
 
@@ -1046,7 +1046,7 @@ Same-PC linked automation exercised independent custom saves, cabinet role rever
 
 ## VMU presentation
 
-![Custom VMU emblems in two-player Training](../assets/journals/development/independent-vmu-emblems-during-two-player-training-378.png)
+![Custom VMU emblems in two-player Training](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/development/independent-vmu-emblems-during-two-player-training-378.png)
 
 Independent VMU overlays provide access to card information and custom emblems.
 
@@ -1102,7 +1102,7 @@ flowchart TD
 
 ## Six shared recording slots
 
-![Recording and playback setup](../assets/journals/engineering/recording-and-playback-setup-350.png)
+![Recording and playback setup](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/engineering/recording-and-playback-setup-350.png)
 
 | Playback mode | Behavior |
 |---|---|
@@ -1183,7 +1183,7 @@ Dedicated profiles reduce manual input configuration.
 
 ## Modern Twin-Sticks
 
-![Generic Twin-Stick illustration](../assets/journals/engineering/06-twin-stick-illustration.png)
+![Generic Twin-Stick illustration](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/engineering/06-twin-stick-illustration.png)
 
 Physical button placement influenced several controller-specific decisions.
 

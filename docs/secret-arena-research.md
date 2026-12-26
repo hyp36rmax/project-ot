@@ -22,9 +22,9 @@ Attract Mode.
 
 | Distorted Shrine | Tangram Zero Orbit |
 |:---:|:---:|
-| ![AJIM in Distorted Shrine](../assets/journals/arenas/ajim-in-distorted-shrine-319.jpg) | ![Tangram Zero Orbit](../assets/journals/arenas/tangram-zero-orbit-364.jpg) |
+| ![AJIM in Distorted Shrine](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/arenas/ajim-in-distorted-shrine-319.jpg) | ![Tangram Zero Orbit](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/arenas/tangram-zero-orbit-364.jpg) |
 | **Space Carrier** | **Training Grid** |
-| ![Space Carrier in LAN VS](../assets/journals/arenas/space-carrier-in-lan-vs-254.png) | ![Training Grid](../assets/journals/arenas/training-grid-365.jpg) |
+| ![Space Carrier in LAN VS](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/arenas/space-carrier-in-lan-vs-254.png) | ![Training Grid](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/arenas/training-grid-365.jpg) |
 
 | Arena | Origin | PROJECT OT contribution |
 |---|---|---|
@@ -162,7 +162,7 @@ Original game and firmware archives remained unchanged throughout development.
 
 # 02. Distorted Shrine
 
-![Prototype Temjin at Distorted Shrine](../assets/journals/arenas/prototype-temjin-at-distorted-shrine-341.png)
+![Prototype Temjin at Distorted Shrine](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/arenas/prototype-temjin-at-distorted-shrine-341.png)
 
 | Property | Native information |
 |---|---|
@@ -225,7 +225,7 @@ Distorted Shrine became our simplest example of expanding access to original arc
 
 # 03. Tangram Zero Orbit
 
-![Virtual-On combat in Tangram Zero Orbit](../assets/journals/arenas/virtual-on-combat-in-tangram-zero-orbit-311.png)
+![Virtual-On combat in Tangram Zero Orbit](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/arenas/virtual-on-combat-in-tangram-zero-orbit-311.png)
 
 | Property | Native information |
 |---|---|
@@ -261,7 +261,7 @@ Finding both descriptors established their original identities. Further research
 
 ## Native gameplay observations
 
-![Tangram boss and ordinary combat](../assets/journals/arenas/11-arena-03.png)
+![Tangram boss and ordinary combat](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/arenas/11-arena-03.png)
 
 Initial experiments compared original boss-associated behavior against ordinary VR combinations.
 
@@ -440,7 +440,7 @@ An empty resource association alone cannot establish whether every intended asse
 
 ## Relationship to Floating Carrier
 
-![Floating Carrier and Space Carrier](../assets/journals/arenas/12-arena-04.png)
+![Floating Carrier and Space Carrier](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/arenas/12-arena-04.png)
 
 Comparing Stage 16 against Floating Carrier revealed several important similarities.
 
@@ -493,7 +493,7 @@ Finding an unfinished environment does not establish exactly how SEGA intended i
 
 # 05. Space Carrier: Building an Orbital Environment
 
-![Space Carrier in LAN VS](../assets/journals/arenas/space-carrier-in-lan-vs-254.png)
+![Space Carrier in LAN VS](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/arenas/space-carrier-in-lan-vs-254.png)
 
 With Stage 16 identity established, development turned toward creating a functional battle environment.
 
@@ -557,7 +557,7 @@ Sun scale also received a 25% increase during visual research.
 
 ### Starfield rendering
 
-![Starfield routing and sun visibility](../assets/journals/arenas/13-arena-05.png)
+![Starfield routing and sun visibility](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/arenas/13-arena-05.png)
 
 One particularly frustrating experiment involved starfield transparency.
 
@@ -614,7 +614,7 @@ Representative linked research completed two native matches and initialized two 
 
 Subsequent gameplay review approved Space Carrier's transition from experimental testing into a supported arena.
 
-![LAN VS combat on Space Carrier](../assets/journals/arenas/lan-vs-combat-on-space-carrier-334.jpg)
+![LAN VS combat on Space Carrier](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/arenas/lan-vs-combat-on-space-carrier-334.jpg)
 
 Automated LAN comparisons confirmed matching Stage 16 selection across both cabinets.
 
@@ -634,7 +634,7 @@ Its original identity belongs to SEGA. Environmental composition and integration
 
 # 06. Training Grid: Attract Mode Discovery
 
-![Training Grid combat](../assets/journals/arenas/training-grid-combat-269.png)
+![Training Grid combat](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/arenas/training-grid-combat-269.png)
 
 Anyone familiar with original Virtual-On arcade presentation has probably seen this environment countless times.
 
@@ -648,7 +648,7 @@ An interesting question emerged during research.
 
 ## Original Guidance resources
 
-![Guidance and battle integration](../assets/journals/arenas/14-arena-06.png)
+![Guidance and battle integration](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/arenas/14-arena-06.png)
 
 | Property | Identification |
 |---|---|
@@ -807,7 +807,7 @@ Subsequent gameplay review confirmed corrected interaction across previously pro
 
 ## The floor problem
 
-![Two early floor experiments](../assets/journals/arenas/15-arena-07.png)
+![Two early floor experiments](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/arenas/15-arena-07.png)
 
 Early development expanded floor geometry to accommodate inherited Floating Carrier restrictions.
 
@@ -821,7 +821,7 @@ Eventually, another approach became considerably more appealing.
 
 ## Restoring original proportions
 
-![Scaled boundary comparison](../assets/journals/arenas/05-boundaries.png)
+![Scaled boundary comparison](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/arenas/05-boundaries.png)
 
 Training Grid returned to its smaller floor dimensions.
 
@@ -980,7 +980,7 @@ This became particularly important for Space Carrier and Training Grid because t
 
 ## Automated linked qualification
 
-![Historical linked match perspectives](../assets/journals/arenas/16-arena-08.png)
+![Historical linked match perspectives](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/arenas/16-arena-08.png)
 
 Two independent LAN cabinet processes operated on one PC during focused arena comparisons.
 

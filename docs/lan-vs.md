@@ -25,6 +25,8 @@ No stations listed? Check **Network Settings → Discovery Visibility** on each 
 2. Your opponent chooses **Accept**. Both players choose **Ready**.
 3. Follow arcade prompts. For a saved VR, choose [CUSTOM LOAD](multiplayer.md#load-a-custom-vr). For stage shortcuts, see [secret arena inputs](training-and-arenas.md#secret-arena-inputs).
 
+![Match Board showing compatibility confirmed and Ready selected](https://fastly.jsdelivr.net/gh/hyp36rmax/project-ot@27e6f6b6a015308d8b8ef1650b1562f4d9cc7f90/assets/rc2/lan-ready.png)
+
 Challenging an available opponent also joins the board. Busy or incompatible stations cannot accept challenges.
 
 ## Direct Connect

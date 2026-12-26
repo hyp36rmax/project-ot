@@ -52,7 +52,7 @@ New cabinet profiles enable native VMU support. Older LAN profiles use a tempora
 
 ## Four secret arenas
 
-Play Distorted Shrine, Tangram Zero Orbit, Space Carrier and Training Grid in Training, Local VS and LAN VS. Pick an arena by name in Training or use [secret arena inputs](docs/training-and-arenas.md#secret-arena-inputs) in VS.
+Play Distorted Shrine, Tangram Zero Orbit, Space Carrier and Training Grid in Training, Local VS and LAN VS. Choose a stage by name in CPU Training. In 2P Training, select a stage in-game. For Local VS and LAN VS, use [secret arena inputs](https://github.com/hyp36rmax/project-ot/blob/main/docs/training-and-arenas.md#secret-arena-inputs).
 
 | Distorted Shrine | Tangram Zero Orbit |
 |---|---|
@@ -90,11 +90,11 @@ RC2 adds Reflex Adapt profiles for Saturn and Dreamcast Twin-Sticks, Saturn Cont
 | HORI EX | Tap Back or Start | Hold A and move your left lever |
 | TANITA | Tap Square or Start | Hold Select and move your left lever |
 
-[Controller setup and shortcuts](docs/controllers.md)
+[Controller setup and shortcuts](https://github.com/hyp36rmax/project-ot/blob/main/docs/controllers.md)
 
 ## Before upgrading
 
-Extract RC2 into a new writable folder. Keep your existing installation until you’ve checked saves and settings. Use matching builds on both LAN stations. See [installation](docs/getting-started.md) and [VMU setup](docs/multiplayer.md).
+Extract RC2 into a new writable folder. Keep your existing installation until you’ve checked saves and settings. Use matching builds on both LAN stations. See [Match Board and Direct Connect](https://github.com/hyp36rmax/project-ot/blob/main/docs/lan-vs.md#match-board), [installation](https://github.com/hyp36rmax/project-ot/blob/main/docs/getting-started.md) and [VMU setup](https://github.com/hyp36rmax/project-ot/blob/main/docs/multiplayer.md).
 
 ## Compatibility
 

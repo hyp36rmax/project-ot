@@ -22,6 +22,8 @@ Use **Borderless Windowed** or **Desktop Fullscreen** for selectable layouts. [C
 
 **Stacked:** P1 plays above P2. Each player sees the match from their own VR.
 
+![Side by Side Local VS with Vert+ framing, P1 on left and P2 on right](https://fastly.jsdelivr.net/gh/hyp36rmax/project-ot@27e6f6b6a015308d8b8ef1650b1562f4d9cc7f90/assets/rc2/local-vert-duel.jpg)
+
 ## Dual Display VS in combat
 
 One PC, two monitors. P1 controls Temjin on one screen. P2 controls Raiden on another. Both views show the same exchange.

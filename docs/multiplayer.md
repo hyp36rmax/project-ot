@@ -12,6 +12,8 @@ Open **Settings → Network → Player Identity**. Player 1 Name uses your saved
 | Local VS, second view | Player 2 Name | Player 2 |
 | LAN VS, either cabinet | That PC’s Player 1 Name | That PC’s Player 1 |
 
+![Network settings with separate Player 1 Name, Player 2 Name and Station Name fields](https://fastly.jsdelivr.net/gh/hyp36rmax/project-ot@27e6f6b6a015308d8b8ef1650b1562f4d9cc7f90/assets/rc2/player-identity.png)
+
 ## Local VS
 
 Check both controllers and [choose a layout](display.md#single-display-and-dual-display-vs) before selecting **Local VS** at Title. Assign a different card to each player if both want to load custom VRs.
@@ -28,13 +30,15 @@ When the stations exchange roles, keep the same local Player 1 assignment. VMU f
 
 ## Load a custom VR
 
-1. Back up the original save. Put a copy of a supported BIN or VMU card image in `VMU Saves`. For VMI/VMS imports, keep the matching pair together in the import folder.
+1. Back up your save. Choose **Settings → Gameplay → Open Save Folder**. Copy your BIN or VMU card image into `VMU Saves`. For individual saves, place matching VMI and VMS files together in `VMU Saves`.
 2. Open **Settings → Gameplay** and choose **Refresh VMU Library**. Assign the card to **Player 1 VMU** or **Player 2 VMU** before starting a new session.
 3. At arcade character select, highlight **CUSTOM LOAD** and confirm. In **Customize Data Select**, wait for the record names and choose the intended VR.
 4. Check the custom colors, name and emblem during combat. Press F9 to change the overlay size or hide it.
 5. When a returning challenger reaches character select, use **CUSTOM LOAD** again. The saved card assignment persists. The game can still ask you to choose a record.
 
 A card can contain several VR records. A save icon alone does not confirm which record is active. If the VR is missing, check for a complete customization record, verify the player assignment and start a fresh session. Leave the library in place until the game closes and any pending save is resolved.
+
+![2P Training with separate P1 and P2 VMU emblems in stacked views](https://fastly.jsdelivr.net/gh/hyp36rmax/project-ot@27e6f6b6a015308d8b8ef1650b1562f4d9cc7f90/assets/rc2/vmu-emblems.png)
 
 ## Player Name and Network Ping
 

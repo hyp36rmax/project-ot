@@ -47,13 +47,13 @@ Windows x64 PC, compatible gamepad or Twin-Sticks, and your legally obtained *Vi
 
 ### Installation
 
-1. Download PROJECT OT RC2 from [GitHub Releases](https://github.com/hyp36rmax/project-ot/releases).
+1. Open [RC2 on GitHub](https://github.com/hyp36rmax/project-ot/releases/tag/v0.8.0-rc.2). Under **Assets**, choose `ProjectOT-v0.8.0-rc.2-Windows-x64.zip`.
 2. Extract into a new writable folder. Keep your earlier installation until you’ve checked saves and settings.
 3. Place your compatible `vonot.zip` and `naomi.zip` in `data/`. Leave both compressed.
 4. Launch `ProjectOT.exe`. First launch prepares arena resources locally.
 5. Hold Start, release and tap again when prompted. Claim each controller separately for Local VS.
 
-[Pick Up & Play Guide](docs/getting-started.md) · [Native source and checksums](docs/packages.md)
+[Pick Up & Play Guide](docs/README.md) · [Native source and checksums](docs/packages.md)
 
 ## Features
 
@@ -133,7 +133,7 @@ Share an ultrawide screen or use separate monitors to recreate a two-cabinet arc
 
 Build a dedicated twin-cabinet setup with modern PC hardware.
 
-Arcade Cabinet Mode keeps two persistent NAOMI cabinet environments, each with independent controls and a separate display.
+Both players keep independent controls. Share one screen or assign a monitor per player under **Settings → Display**.
 
 Turn on **Settings → Gameplay → Arcade Cabinet Mode** to keep both cabinets running between matches.
 
@@ -363,7 +363,7 @@ Plug in two sets of Twin-Sticks, set up two displays and play head-to-head, just
 
 ## Downloads & Support
 
-[Downloads & Releases](https://github.com/hyp36rmax/project-ot/releases) | [Pick Up & Play](docs/getting-started.md) | [Compatible Controllers](docs/controllers.md) | [Known Issues](docs/known-issues.md) | [Report a Problem](https://github.com/hyp36rmax/project-ot/issues) | [Credits](CREDITS.md)
+[Downloads & Releases](https://github.com/hyp36rmax/project-ot/releases) | [Pick Up & Play](docs/README.md) | [Compatible Controllers](docs/controllers.md) | [Known Issues](docs/known-issues.md) | [Report a Problem](https://github.com/hyp36rmax/project-ot/issues) | [Credits](CREDITS.md)
 
 ---
 

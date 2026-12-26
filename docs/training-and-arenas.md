@@ -27,6 +27,8 @@ Press **Esc**, open **Command Guide** and choose a VR. **Basic Moves** covers sh
 
 Overlays appear when combat begins. In 2P Training, watch your own side. Press **F4** to cycle views through Off. Press again for Compact. Open **Esc → Training → Training Data** to inspect a move.
 
+![Training Data settings for frame displays](https://fastly.jsdelivr.net/gh/hyp36rmax/project-ot@27e6f6b6a015308d8b8ef1650b1562f4d9cc7f90/assets/rc2/training-frame-settings.png)
+
 | Tool | What to check |
 |---|---|
 | Input History | Direction changes, button presses and releases, newest first |
@@ -34,6 +36,8 @@ Overlays appear when combat begins. In 2P Training, watch your own side. Press *
 | Frame Data | Startup before an attack, Active when it can hit or fire, Recovery before control returns |
 | Frame Meter | Read Startup in green, Active in red and Recovery in blue. Adjust **Frame Range** to zoom in or out. |
 | Cancel Meter | Under **Frame Meter**, turn on **Show Cancel Window** and choose **Cancel Into**. Look for when that follow-up can interrupt recovery. |
+
+![2P Training with independent input and frame displays during combat](https://fastly.jsdelivr.net/gh/hyp36rmax/project-ot@27e6f6b6a015308d8b8ef1650b1562f4d9cc7f90/assets/rc2/training-meters.jpg)
 
 ## Record a two-player drill
 
@@ -43,9 +47,9 @@ Press **Esc → Training** during combat. Find **Record & Playback** on the righ
 
 **CPU Training example:** Record From offers Player or CPU. With **Player 2** as Training Partner, choose Player 1 or Player 2.
 
-1. Choose one of six shared slots. Pick **Record From**, then **Record**.
+1. Choose one of six shared slots. Under **Record From**, select **Player 1** or **Player 2**. Choose **Record** to resume combat and start recording.
 2. Perform a move on that player's controller. Reopen Training and choose **Stop Recording**. Pick another slot for your next take.
-3. Set **Playback Mode**, then choose **Play**. Control the other player during playback.
+3. Select a slot containing a recording. Empty slots disable **Play**. Set **Playback Mode**, then choose **Play** to resume combat. Use your other controller to respond.
 4. Choose **Stop Playback** to restore live control.
 
 | Playback Mode | Practice |

@@ -13,9 +13,11 @@
 
 Choose **LAN VS** directly from Title. Discovery starts on entry.
 
-![Match Board before another station joins, with Join highlighted](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@a8d39d8f79327238f5b8c491ab2225aaf5430a69/assets/rc2/setup-match-board.png)
+![RC2 Match Board showing Station1 available and Station2 and Station3 in a match](https://fastly.jsdelivr.net/gh/hyp36rmax/project-ot@57674ee2ca26dbbbdfa4bc0434ea6afd2d74a44a/assets/rc2/lan-match-board-live.png)
 
-**Before another station appears:** Choose **Join** to receive invitations. If needed, open **Network Settings** and check **Discovery Visibility**.
+Choose **Join** to receive invitations. Here, Station1 shows **Joined · Available**. Station2 and Station3 show **In Match**. Wait until an opponent becomes available before sending a challenge.
+
+No stations listed? Check **Network Settings → Discovery Visibility** on each PC.
 
 ![Network Settings with Discovery Visibility turned on](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@e25d6970e1c4bb29c18d55d6292f501fe7c5af65/assets/rc2/guide-lan-vs.png)
 

@@ -22,6 +22,14 @@ Use **Borderless Windowed** or **Desktop Fullscreen** for selectable layouts. [C
 
 **Stacked:** P1 plays above P2. Each player sees the match from their own VR.
 
+## Dual Display VS in combat
+
+One PC, two monitors. P1 controls Temjin on one screen. P2 controls Raiden on another. Both views show the same exchange.
+
+| P1: Temjin | P2: Raiden |
+|---|---|
+| ![Temjin fires across a barrier toward Raiden](https://fastly.jsdelivr.net/gh/hyp36rmax/project-ot@4d010fe1aff099f842ccad1b7896ad57dd0c6a96/assets/rc2/dual-display-temjin.png) | ![Raiden faces Temjin as a shot crosses the arena](https://fastly.jsdelivr.net/gh/hyp36rmax/project-ot@4d010fe1aff099f842ccad1b7896ad57dd0c6a96/assets/rc2/dual-display-raiden.png) |
+
 ## Arcade Cabinet Mode
 
 Open **Settings → Gameplay → Arcade Cabinet Mode** under **Versus**. Turn it on to keep both cabinets running between matches. Monitor assignments stay under **Display**.

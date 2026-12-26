@@ -45,7 +45,7 @@ These previews use a 16:9 Samsung display. Selecting 21:9 fits a wider picture i
 
 ![Dual Display VS with independent P1 and P2 monitor and aspect assignments](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@a8d39d8f79327238f5b8c491ab2225aaf5430a69/assets/rc2/setup-dual-display.png)
 
-**Dual Display VS:** This setup assigns P1 to a 2560 × 1440 display and P2 to a 5120 × 1440 display. Both player views use 16:9 here. Set each aspect independently to suit your monitors.
+**Dual Display VS:** This setup assigns P1 to a 2560 × 1440 display and P2 to a 5120 × 1440 display. Both player views use 16:9 here. Set each aspect independently to suit your monitors. [See both player views during combat](local-vs.md#dual-display-vs-in-combat)
 
 ## Aspect ratio and quality
 

@@ -344,7 +344,7 @@ Exploring matchups, testing weapon interactions, practicing advanced cancels and
 
 Building upon our Local VS foundation, both players have access to independent training tools.
 
-![Two-player Training](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/development/two-player-training-278.png)
+![Two-player Training](https://github.com/hyp36rmax/project-ot/raw/main/assets/journals/development/two-player-training-278.png)
 
 Independent armor settings, adjustable weapon gauges, frozen timers and removal of low-energy audio warnings create a more comfortable environment for extended training sessions.
 
@@ -463,7 +463,7 @@ Movement synchronization became a more meaningful measurement. Both cabinets suc
 
 Understanding individual arena characteristics proved just as important as gaining access.
 
-![Tangram Zero Orbit](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/development/tangram-zero-orbit-313.png)
+![Tangram Zero Orbit](https://github.com/hyp36rmax/project-ot/raw/d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/development/tangram-zero-orbit-313.png)
 
 ### Space Carrier: From an Unfinished Environment to an Orbital Arena
 
@@ -601,7 +601,7 @@ Development eventually expanded to accommodate several configurations.
 | Super Ultrawide | Two widescreen views sharing one display |
 | Arcade Cabinet Mode | Dedicated arcade installations |
 
-![Local VS layouts](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/development/local-vs-layouts-232.png)
+![Local VS layouts](https://github.com/hyp36rmax/project-ot/raw/d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/development/local-vs-layouts-232.png)
 
 ![Local VS layouts](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/development/local-vs-layouts-225.png)
 
@@ -847,7 +847,7 @@ Someone watching a match should immediately recognize who's playing.
 
 Local VS supports independent player handles regardless of physical controller assignments. LAN VS uses each station's configured player identity.
 
-![Local VS player names](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/development/local-vs-player-names-236.png)
+![Local VS player names](https://github.com/hyp36rmax/project-ot/raw/d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/development/local-vs-player-names-236.png)
 
 ### Competitive Presentation
 

@@ -24,7 +24,7 @@ Attract Mode.
 |:---:|:---:|
 | ![AJIM in Distorted Shrine](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/arenas/ajim-in-distorted-shrine-319.jpg) | ![Tangram Zero Orbit](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/arenas/tangram-zero-orbit-364.jpg) |
 | **Space Carrier** | **Training Grid** |
-| ![Space Carrier in LAN VS](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/arenas/space-carrier-in-lan-vs-254.png) | ![Training Grid](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/arenas/training-grid-365.jpg) |
+| ![Space Carrier in LAN VS](https://github.com/hyp36rmax/project-ot/raw/main/assets/journals/arenas/space-carrier-in-lan-vs-254.png) | ![Training Grid](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/arenas/training-grid-365.jpg) |
 
 | Arena | Origin | PROJECT OT contribution |
 |---|---|---|
@@ -225,7 +225,7 @@ Distorted Shrine became our simplest example of expanding access to original arc
 
 # 03. Tangram Zero Orbit
 
-![Virtual-On combat in Tangram Zero Orbit](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/arenas/virtual-on-combat-in-tangram-zero-orbit-311.png)
+![Virtual-On combat in Tangram Zero Orbit](https://github.com/hyp36rmax/project-ot/raw/main/assets/journals/arenas/virtual-on-combat-in-tangram-zero-orbit-311.png)
 
 | Property | Native information |
 |---|---|
@@ -493,7 +493,7 @@ Finding an unfinished environment does not establish exactly how SEGA intended i
 
 # 05. Space Carrier: Building an Orbital Environment
 
-![Space Carrier in LAN VS](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/arenas/space-carrier-in-lan-vs-254.png)
+![Space Carrier in LAN VS](https://github.com/hyp36rmax/project-ot/raw/main/assets/journals/arenas/space-carrier-in-lan-vs-254.png)
 
 With Stage 16 identity established, development turned toward creating a functional battle environment.
 

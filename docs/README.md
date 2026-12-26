@@ -30,7 +30,7 @@ Start with [Compatibility & Troubleshooting](known-issues.md) or jump to [step-b
 
 ## Behind PROJECT OT
 
-[Project overview](../README.md) · [Development history](development-history.md) · [Credits](../CREDITS.md) · [Legal notes](../LEGAL.md)
+[Project overview](../README.md) · [Development Journal](development-history.md) · [Engineering & Technical Journal](technical-journal.md) · [Secret Arena Research](secret-arena-research.md) · [Credits](../CREDITS.md) · [Legal notes](../LEGAL.md)
 
 ## RC1 archive
 

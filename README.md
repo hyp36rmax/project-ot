@@ -359,7 +359,17 @@ PROJECT OT started with a simple goal. Keep original arcade gameplay intact and 
 
 Plug in two sets of Twin-Sticks, set up two displays and play head-to-head, just like a pair of linked NAOMI cabinets.
 
-[Read more about PROJECT OT](docs/development-history.md)
+### Development Journals
+
+Explore development decisions, engineering challenges and discoveries behind PROJECT OT.
+
+| Journal | Overview |
+|---|---|
+| **[Development Journal](docs/development-history.md)** | From original SEGA NAOMI hardware and Twin-Sticks to widescreen gameplay, linked cabinets, competitive play and RC2. |
+| **[Engineering & Technical Journal](docs/technical-journal.md)** | Flycast Lean VOOT, Runtime optimizations, input latency, frame presentation, cabinet synchronization, Training and VMU integration. |
+| **[Secret Arena Research](docs/secret-arena-research.md)** | Discovering hidden environments, investigating unused stage resources and bringing four additional arenas into playable matches. |
+
+**Built for Virtual-On fans, by a Virtual-On fan.**
 
 ## Downloads & Support
 

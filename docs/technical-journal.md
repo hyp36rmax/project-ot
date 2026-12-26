@@ -327,6 +327,12 @@ Startup time, menu navigation and loading behavior were excluded from active com
 
 Local VS provided our primary comparative workload.
 
+**Engineering responsibilities**
+
+Flycast Lean VOOT handles NAOMI execution, rendering, presentation and native cabinet communication. PROJECT OT Experience handles controller acquisition, player ownership, input routing and session coordination.
+
+Individual Runtime studies measure specific engineering changes. Local VS input delivery and overall resource measurements reflect integrated configurations.
+
 ## Benchmark configuration
 
 | Component | Configuration |

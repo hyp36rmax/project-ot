@@ -255,6 +255,8 @@ Tangram Zero Orbit has no ground or arena obstacles. Training Grid has a bounded
 
 ### Local VS Input Timing and Frame Pacing
 
+PROJECT OT combines Flycast Lean VOOT Runtime optimizations with dedicated controller acquisition and input routing through its Experience framework. Published Local VS input measurements reflect both working together.
+
 Short pre-RC2 combat tests showed a **2.20 ms (21%)** drop in software input time. P1 and P2 medians averaged **8.39 ms**, down from **10.59 ms**. A separate renderer test showed **33% shorter P95 frame intervals**.
 
 ![Local VS software timing comparison. Median input time fell from 10.59 to 8.39 ms and P95 frame interval from 28.55 to 19.20 ms.](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@765f9192abbd1eb33eac36ebbe25d03b9c1e1537/assets/rc2/local-vs-timing.png)

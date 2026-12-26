@@ -24,6 +24,8 @@ On LAN, press **F6** during combat to change your aspect ratio independently. Un
 
 How quickly does each player’s input register during a match? Short Local VS tests compared Flycast 2.7 with Flycast Lean VOOT during Temjin vs. Raiden combat.
 
+Local VS input comparisons include Flycast Lean VOOT running alongside PROJECT OT Experience. Separate renderer measurements cover frame pacing.
+
 ![Pre-RC2 Local VS software tests vs Flycast 2.7. Average median input time down 21%, share over 16.67 ms down 49%, P95 frame interval down 33%.](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@765f9192abbd1eb33eac36ebbe25d03b9c1e1537/assets/rc2/combat-performance.png)
 
 | Local VS measurement | Flycast 2.7 | Flycast Lean VOOT |

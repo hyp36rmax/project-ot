@@ -1183,7 +1183,9 @@ Dedicated profiles reduce manual input configuration.
 
 ## Modern Twin-Sticks
 
-![Generic Twin-Stick illustration](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@d22646013426a1c8b514e02aed14b3f4003bebfc/assets/journals/engineering/06-twin-stick-illustration.png)
+![Tanita VCD-18-c Twin-Stick, technical line drawing](../assets/journals/engineering/06-twin-stick-illustration.png)
+
+[Hardware reference: Tanita VCD-18-c](https://www.tanita.co.jp/news/2024/0130/9975/)
 
 Physical button placement influenced several controller-specific decisions.
 

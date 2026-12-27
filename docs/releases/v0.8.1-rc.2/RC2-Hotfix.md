@@ -22,7 +22,7 @@ Playing VOOT on a 4K display at 150% Windows scaling could put Frame Data on ano
 
 Pause a match and open **Settings > Graphics**. Adjust Rendering Quality, VSync, Texture Filtering or Anisotropic Filtering. Select **Resume** to apply changes without restarting your match.
 
-![Graphics settings showing High 1080p and Use Cabinet Settings for VSync, Texture Filtering and Anisotropic Filtering](live-graphics.png)
+![Graphics settings showing High 1080p and Use Cabinet Settings for VSync, Texture Filtering and Anisotropic Filtering](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@e030f549b9423707acd5fbeba634196c9d53c8af/docs/releases/v0.8.1-rc.2/live-graphics.png)
 
 *Fresh installs use High (1080p). VSync, Texture Filtering and Anisotropic Filtering default to Use Cabinet Settings.*
 
@@ -30,7 +30,7 @@ Pause a match and open **Settings > Graphics**. Adjust Rendering Quality, VSync,
 
 When a newer public release is available, select **Update Available** below Settings and Exit on the Title screen. Check your current version, available version and release type. Select **Open GitHub Releases** to visit the release page.
 
-![Expanded Update Available banner with current version, new release, release type and GitHub Releases link](update-available.png)
+![Expanded Update Available banner with current version, new release, release type and GitHub Releases link](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@e030f549b9423707acd5fbeba634196c9d53c8af/docs/releases/v0.8.1-rc.2/update-available.png)
 
 *Example notification showing an upgrade from v0.8.0-rc.2 to v0.8.1-rc.2.*
 

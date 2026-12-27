@@ -11,9 +11,9 @@ PROJECT OT pairs original SEGA NAOMI gameplay with modern controllers, expanded 
 
 Built around the original arcade release, the goal is to make *Oratorio Tangram* more accessible without changing what made it special.
 
-## Release Candidate 2 · `v0.8.0-rc.2` · Windows x64
+## RC2 Hotfix · `v0.8.1-rc.2` · Windows x64
 
-[Release notes and performance results](RELEASE-NOTES.md) · [RC2 setup](#installation) · [Package versions and checksums](docs/packages.md)
+[Hotfix release notes](docs/releases/v0.8.1-rc.2/RC2-Hotfix.md) · [Original RC2 release notes and performance results](RELEASE-NOTES.md) · [RC2 setup](#installation) · [Package versions and checksums](docs/packages.md)
 
 | RC2 highlights | What you can do |
 |---|---|
@@ -47,7 +47,7 @@ Windows x64 PC, compatible gamepad or Twin-Sticks, and your legally obtained *Vi
 
 ### Installation
 
-1. Open [RC2 on GitHub](https://github.com/hyp36rmax/project-ot/releases/tag/v0.8.0-rc.2). Under **Assets**, choose `ProjectOT-v0.8.0-rc.2-Windows-x64.zip`.
+1. Open [RC2 on GitHub](https://github.com/hyp36rmax/project-ot/releases/tag/v0.8.1-rc.2). Under **Assets**, choose `ProjectOT-v0.8.1-rc.2-Windows-x64.zip`.
 2. Extract into a new writable folder. Keep your earlier installation until you’ve checked saves and settings.
 3. Place your compatible `vonot.zip` and `naomi.zip` in `data/`. Leave both compressed.
 4. Launch `ProjectOT.exe`. First launch prepares arena resources locally.
@@ -162,7 +162,7 @@ Choose **Settings → Display → Session → Local VS**. Under **Single Display
 | 21:9 | Stacked Hor+ or Side by Side Vert+ |
 | 32:9 | Side by side: two 16:9 views |
 
-Hor+ shows more scenery to either side. Vert+ shows more above and below your VR. Choose **Borderless Windowed** or **Desktop Fullscreen** for selectable layouts. For two monitors, choose **Dual Display VS** and set each player's aspect ratio separately.
+Hor+ shows more scenery to either side. Vert+ shows more above and below your VR. Choose **Borderless** for selectable layouts or **Windowed** for a resizable window. For two monitors, choose **Dual Display VS** and set each player's aspect ratio separately.
 
 [Compare layouts and monitor assignments](docs/display.md#single-display-and-dual-display-vs) · [Rendering Quality and VSync](docs/display.md#graphics)
 

@@ -7,7 +7,7 @@ From Title, open **Settings → Display**. Set **Session** to **Local VS** for t
 ### One monitor
 
 1. Choose **Display Mode → Single Display** and select your monitor.
-2. Set **Presentation Mode** to **Borderless Windowed** or **Desktop Fullscreen**.
+2. Set **Presentation Mode** to **Borderless**.
 3. Under **Arrangement & Fit**, choose **Aspect Ratio**. This sets the shape of the whole shared picture. With automatic sizing, PROJECT OT uses your monitor’s aspect ratio.
 4. At **16:9** or **21:9**, select **Local VS Layout**. Choose **Stacked Hor+** or **Side by Side Vert+**. You can also use the two split icons above **Aspect Ratio**.
 5. Choose **Keep** when prompted. Check both player areas in the preview before starting Local VS.
@@ -41,7 +41,7 @@ These previews use a 16:9 Samsung display. Selecting 21:9 fits a wider picture i
 2. Under **Settings → Display**, set **Session** to **Local VS** and **Display Mode** to **Dual Display VS**.
 3. Use **Identify Displays** to match screen numbers. Assign **Player 1 Display** and **Player 2 Display** to different monitors.
 4. Set **Player 1 Aspect Ratio** and **Player 2 Aspect Ratio** independently. Use **Swap Displays** to trade sides.
-5. Choose **Borderless Windowed** or **Desktop Fullscreen**. Check both assignments and choose **Keep**.
+5. Choose **Borderless**. Check both assignments and choose **Keep**.
 
 ![Dual Display VS with independent P1 and P2 monitor and aspect assignments](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@a8d39d8f79327238f5b8c491ab2225aaf5430a69/assets/rc2/setup-dual-display.png)
 
@@ -53,7 +53,7 @@ Original **4:3** keeps arcade framing. **Hor+** expands horizontal coverage with
 
 ## Graphics
 
-Open **Settings → Graphics** for **Rendering Quality**, **VSync**, **Texture Filtering** and **Anisotropic Filtering**. Choose Original 480p, Performance 720p, High 1080p (default), Ultra 1440p or 4K 2160p. If two views slow down play, try a lower rendering quality first. Graphics changes apply when you start your next session.
+Open **Settings → Graphics** for **Rendering Quality**, **VSync**, **Texture Filtering** and **Anisotropic Filtering**. Choose Original 480p, Performance 720p, High 1080p (default), Ultra 1440p or 4K 2160p. If two views slow down play, try a lower rendering quality first. During a match, select **Resume** to apply graphics changes.
 
 ![Graphics settings with High 1080p selected, VSync and filtering options](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@a8d39d8f79327238f5b8c491ab2225aaf5430a69/assets/rc2/setup-graphics.png)
 

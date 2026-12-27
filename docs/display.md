@@ -53,7 +53,9 @@ Original **4:3** keeps arcade framing. **Hor+** expands horizontal coverage with
 
 ## Graphics
 
-Open **Settings → Graphics** for **Rendering Quality**, **VSync**, **Texture Filtering** and **Anisotropic Filtering**. Choose Original 480p, Performance 720p, High 1080p (default), Ultra 1440p or 4K 2160p. If two views slow down play, try a lower rendering quality first. During a match, select **Resume** to apply graphics changes.
+Pause the match and open **Settings → Graphics**. Adjust **Rendering Quality**, **VSync**, **Texture Filtering** or **Anisotropic Filtering**. Select **Resume** to apply changes without restarting the match.
+
+For **Rendering Quality**, choose Original 480p, Performance 720p, High 1080p, Ultra 1440p or 4K 2160p. Fresh installs use High 1080p and **Use Cabinet Settings** for VSync and both filtering options. If two views slow down play, try a lower rendering quality first.
 
 ![Graphics settings with High 1080p selected, VSync and filtering options](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@a8d39d8f79327238f5b8c491ab2225aaf5430a69/assets/rc2/setup-graphics.png)
 

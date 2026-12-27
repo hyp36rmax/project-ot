@@ -9,9 +9,10 @@
 1. [Getting Started](getting-started.md): Check Windows requirements, add your game files and launch PROJECT OT.
 2. [Controllers](controllers.md): Assign P1 and P2, then check inputs in **Test Controls**. See [controller profiles](controllers.md#choose-a-profile) for traditional and modern gamepads, Twin-Sticks, Reflex Adapt, Raphnet and custom PCBs.
 3. [Display](display.md): Choose monitors and compare [stacked, side-by-side and dual layouts](display.md#single-display-and-dual-display-vs).
-4. [Graphics](display.md#graphics): Set Rendering Quality, VSync and filtering.
+4. [Graphics](display.md#graphics): Change Rendering Quality, VSync and filtering during a match. Select **Resume** to apply changes.
 5. [Audio](audio.md): Select an output, adjust volume or mute, and test each speaker.
 6. [Gameplay](gameplay.md): Set round rules, unlock hidden VRs, assign VMUs and configure Arcade Cabinet Mode.
+7. [Update notifications](getting-started.md#update-notifications): Compare versions and find the latest release from the Title screen.
 
 ## Choose how to play
 

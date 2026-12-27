@@ -36,6 +36,14 @@ runtime/
 
 This is a partial folder listing. Keep the other extracted files too.
 
+## Update notifications
+
+When connected to the internet, PROJECT OT checks GitHub once at startup. If a newer public release is available, select **Update Available** below **Settings** and **Exit** on the Title screen.
+
+The banner shows your current version, the new version and the release type. Select **Open GitHub Releases** to [view the available builds](https://github.com/hyp36rmax/project-ot/releases). PROJECT OT never downloads or installs updates automatically.
+
+[View the expanded banner](releases/v0.8.1-rc.2/RC2-Hotfix.md#update-notifications)
+
 ## Moving from another build
 
 Close the game on both stations. Back up your settings, cabinet saves and `VMU Saves` before moving anything. Use a fresh extraction. Avoid mixing older executables, configuration manifests or Runtime DLLs with RC2. To transfer just a card, import a copy of its current image in the new installation and assign it to a player.

@@ -17,6 +17,8 @@ Built around the original arcade release, the goal is to make *Oratorio Tangram*
 
 | RC2 highlights | What you can do |
 |---|---|
+| [Live graphics settings](docs/display.md#graphics) | Adjust Rendering Quality, VSync and filtering mid-match. Select **Resume** to apply changes. |
+| [Update notifications](docs/getting-started.md#update-notifications) | Select **Update Available** on the Title screen to compare versions and open GitHub Releases. |
 | Controllers | Use modern pads, arcade Twin-Sticks or original SEGA hardware with Reflex Adapt and Raphnet. |
 | Local VS | Play side by side, stacked or across two displays. |
 | LAN VS | Bring your own VMU, player name and display settings. Check ping during combat. |

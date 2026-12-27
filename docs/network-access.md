@@ -1,5 +1,9 @@
 # Windows network access
 
+## Release check
+
+When online, PROJECT OT checks GitHub once at startup for newer public releases. It never polls in the background or downloads updates automatically. [Title screen update notifications](getting-started.md#update-notifications)
+
 ## LAN VS authorization
 
 Choose **LAN VS** from Title. If Windows prompts for access, check the application name and executable path against your current installation. Allow only intended access on a trusted **Private** network.

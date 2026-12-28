@@ -919,6 +919,24 @@ Hopefully PROJECT OT gives longtime players another reason to bring out their Tw
 
 ---
 
+## December 28, 2026: Community Feedback & Controller Refinements
+
+Within days of releasing RC2 over Christmas, members of our VOOT community were already sharing controller configurations and identifying areas where we could improve.
+
+ChexGuy brought up something straightforward. Why should someone have to assign an unwanted action to a button they don't use?
+
+Zaarock suggested an optional way to prevent accidental jumps while rotating with a gamepad.
+
+Both made sense.
+
+We expanded Traditional Gamepad customization, reorganized YOUR CONTROLS and introduced dedicated Special assignment for supported Virtuaroids.
+
+Alongside these changes, we continued investigating performance during Local VS and 2P Training, identifying opportunities to reduce unnecessary processing and improve communication between gameplay instances and our Training tools.
+
+Much of this work came directly from people playing VOOT.
+
+---
+
 ## Moving Forward
 
 ### Beyond RC2

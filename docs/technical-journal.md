@@ -1293,6 +1293,63 @@ Individual engineering studies retain their original scope. Automated measuremen
 
 ---
 
+# 15. Controller and Performance Update (v0.8.2-rc.2)
+
+## Reducing Experience Host Overhead
+
+During high-intensity Local VS and 2P Training sessions, we investigated additional CPU overhead associated with managing multiple gameplay instances.
+
+We identified repeated display layout requests during combat, even when player viewports remained unchanged.
+
+Experience now avoids redundant requests while continuing to respond to actual display and window geometry changes.
+
+| Measurement | Previous | Updated | Reduction |
+|---|---:|---:|---:|
+| Local VS redundant layout requests | 1,200 | 0 | 100% |
+| 2P Training redundant layout requests | 1,200 | 0 | 100% |
+| Local VS Experience host CPU time | 1,109 ms | 578 ms | 48% |
+| 2P Training Experience host CPU time | 922 ms | 563 ms | 39% |
+
+*Matched 20-second development measurements at 1080p Borderless. CPU measurements apply specifically to PROJECT OT Experience.*
+
+## Shared Memory Training Telemetry
+
+2P Training manages independent gameplay instances, player inputs, recording, playback and up to ten Training widgets.
+
+Flycast Lean VOOT and PROJECT OT Experience now exchange linked Training telemetry through shared memory, reducing repeated file access and addressing intermittent write failures.
+
+```mermaid
+flowchart TD
+    A["PROJECT OT Experience"]
+    B["P1 Flycast Lean VOOT"]
+    C["P2 Flycast Lean VOOT"]
+    D["P1 Shared Memory"]
+    E["P2 Shared Memory"]
+    F["P1 Training Widgets"]
+    G["P2 Training Widgets"]
+
+    B --> D
+    C --> E
+    D --> A
+    E --> A
+    A --> F
+    A --> G
+```
+
+*Conceptual telemetry flow.*
+
+## Performance attribution
+
+| Improvement | Engineering ownership |
+|---|---|
+| Redundant layout elimination | Experience |
+| Title video shutdown | Experience |
+| Single application presentation | Experience |
+| Training telemetry exchange | Flycast Lean VOOT + Experience |
+| Controller customization | Experience |
+
+---
+
 # Preserving Virtual-On
 
 PROJECT OT began with an interest in experiencing *Oratorio Tangram 5.66* properly on modern hardware.

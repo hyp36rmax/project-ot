@@ -8,6 +8,10 @@
 4. Under **Gameplay**, choose round rules, [unlock hidden VRs](gameplay.md#unlock-hidden-characters) and assign separate VMUs. Set [player names](multiplayer.md#set-up-player-names) under **Network**. Both players share [gameplay audio](audio.md#local-vs-and-saved-settings).
 5. Return to Title and select **Local VS**. Follow arcade prompts on both views. [Secret arena inputs](training-and-arenas.md#secret-arena-inputs)
 
+## One taskbar icon
+
+Local VS and 2P Training share one PROJECT OT taskbar icon and one Alt+Tab entry in Windowed and Borderless modes. This applies across one or two displays. Each player still has an independent gameplay instance.
+
 ## Choose a layout
 
 | Setup | Choose |

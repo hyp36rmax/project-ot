@@ -21,6 +21,45 @@ Open **Settings → Controllers**. Select **Player 1** or **Player 2**, confirm 
 
 Use **Button Mapping** for editable inputs and **Analog Configuration** for calibration and dead zones. Xbox and compatible XInput pads support both gamepad layouts. Use a compatible XInput setup with PlayStation controllers.
 
+## Traditional Gamepad
+
+Choose **Game Pad (Traditional)** under **Settings → Controllers**. **YOUR CONTROLS** groups actions into Movement, Turn Action and Weapons. Select Primary or Alternate within each tile to edit that binding independently.
+
+### Unassign Button Mappings
+
+![Center Weapon Alternate shown as Unassigned](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@941eb064f25ba61c7fab04c1f180bd2e7e8235d6/docs/releases/v0.8.2-rc.2/unassign.png)
+
+| Input | Action |
+|---|---|
+| Gamepad X | Unassign |
+| Delete / Backspace | Unassign |
+| Mouse | Clear |
+
+Select a Primary or Alternate binding, choose **Unassign**, then **Save Changes**.
+
+If you prefer LB and RB for Left Weapon and Right Weapon, you can remove your dedicated LT + RT Center Weapon assignment. Pressing LB and RB simultaneously will continue to activate Center Weapon.
+
+### Jump Suppression During Rotation
+
+![Jump Suppression During Rotation enabled](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@941eb064f25ba61c7fab04c1f180bd2e7e8235d6/docs/releases/v0.8.2-rc.2/rotation.png)
+
+| Setting | Behavior |
+|---|---|
+| Off (Default) | Jump and rotation remain independent. |
+| On | Jump is suppressed while rotating in either direction. |
+
+Normal Jump behavior resumes once rotation ends. Configure independently for P1 and P2.
+
+### Special Button Assignment
+
+Assign Special through **YOUR CONTROLS → Weapons → Special**.
+
+Cypher players can transform with a single button press. Availability depends on your selected Virtuaroid.
+
+Special defaults to Unassigned.
+
+![Traditional Gamepad dashboard with Special assigned to RB](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@941eb064f25ba61c7fab04c1f180bd2e7e8235d6/docs/releases/v0.8.2-rc.2/special.png)
+
 ## Twin-Sticks
 
 | Profile | Special | Quick Message |

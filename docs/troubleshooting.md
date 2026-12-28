@@ -14,6 +14,14 @@ Check the required game/firmware revision and placement against the package inst
 
 Open **Settings → Controllers**, confirm the player/profile, release inputs and reclaim a reconnected ambiguous device. Use Test Controls for both players. One physical device cannot belong to both. See [Controller Setup](controllers.md).
 
+## Traditional Gamepad shortcuts
+
+| Symptom | What to check |
+|---|---|
+| An unwanted shortcut activates Center Weapon | [Unassign](controllers.md#unassign-button-mappings) only that binding and save. Left Weapon + Right Weapon still activates Center Weapon. |
+| Jump activates while turning | Enable [Jump Suppression During Rotation](controllers.md#jump-suppression-during-rotation) for that player. |
+| Cypher does not transform with a dedicated button | [Assign Special](controllers.md#special-button-assignment) under **YOUR CONTROLS → Weapons**, then save. Special starts unassigned. |
+
 ## Display or audio looks wrong
 
 | Symptom | Try this |

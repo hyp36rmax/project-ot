@@ -60,6 +60,10 @@ Press **Esc → Training** during combat. Find **Record & Playback** on the righ
 
 Recordings are temporary. Resetting a round or leaving Training can clear them.
 
+### 2P Training telemetry
+
+Flycast Lean VOOT and PROJECT OT Experience now exchange linked Training data through shared memory. This reduces repeated file access and addresses intermittent write failures. P1 and P2 retain separate inputs and overlay data. Recording and playback still follow your player selections.
+
 ## Secret arena inputs
 
 In CPU Training, choose **Stage** by name. In 2P Training, use in-game stage selection. In Local VS or LAN VS, highlight the entry below, hold the indicated Turbo and press Start once.

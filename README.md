@@ -17,6 +17,8 @@ Built around the original arcade release, the goal is to make *Oratorio Tangram*
 
 | RC2 highlights | What you can do |
 |---|---|
+| [Traditional Gamepad](docs/controllers.md#traditional-gamepad) | Customize Primary and Alternate bindings, remove unwanted assignments, assign Special and prevent accidental jumps while rotating. |
+| [Single Application](docs/local-vs.md#one-taskbar-icon) | Play Local VS and 2P Training across one or two displays with one taskbar icon and Alt+Tab entry. |
 | [Live graphics settings](docs/display.md#graphics) | Adjust Rendering Quality, VSync and filtering mid-match. Select **Resume** to apply changes. |
 | [Update notifications](docs/getting-started.md#update-notifications) | Select **Update Available** on the Title screen to compare versions and open GitHub Releases. |
 | Controllers | Use modern pads, arcade Twin-Sticks or original SEGA hardware with Reflex Adapt and Raphnet. |
@@ -114,6 +116,23 @@ Xbox and compatible XInput gamepads work with both Game Pad layouts. For PlaySta
 Hardware testing covered all supported controllers across multiple configurations. Use **Test Controls** to check your setup before a match.
 
 [Controller setup and shortcuts](docs/controllers.md)
+
+#### Traditional Gamepad
+
+Customize your controls under **Settings → Controllers → Game Pad (Traditional)**.
+
+![Traditional Gamepad dashboard with Special assigned to RB](https://cdn.jsdelivr.net/gh/hyp36rmax/project-ot@941eb064f25ba61c7fab04c1f180bd2e7e8235d6/docs/releases/v0.8.2-rc.2/special.png)
+
+| Feature | Function |
+|---|---|
+| Primary and Alternate | Assign up to two inputs per action. |
+| Unassign | Clear individual bindings without affecting other assignments. |
+| Jump Suppression During Rotation | Prevent unintended jumps while rotating. Off by default. |
+| Special | Assign a dedicated button for supported Virtuaroid actions, including Cypher transformation. |
+
+Simultaneous Left Weapon and Right Weapon inputs continue to activate Center Weapon.
+
+[Controller setup and customization](docs/controllers.md#traditional-gamepad)
 
 ### Local VS: One PC, Two Players
 

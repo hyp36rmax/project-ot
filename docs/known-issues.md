@@ -1,5 +1,7 @@
 # PROJECT OT: Compatibility & Troubleshooting
 
+**Controller & Performance Update · v0.8.2-rc.2** · [Current release notes](releases/v0.8.2-rc.2/RC2-Controller-Performance.md)
+
 **RC2 · v0.8.0-rc.2** · [Player guides](README.md) · [Troubleshooting](troubleshooting.md) · [RC1 archive](known-issues-v0.5.0-rc.1.md)
 
 ## Controllers
@@ -44,6 +46,8 @@ RC2 does not offer Internet Netplay, rollback, spectator mode or gameplay-trigge
 Press **F12** for [Feedback & Diagnostics](feedback.md). Include play mode, controller profiles, player assignments, display layout and steps to reproduce. For audio issues, note whether silence affects speaker tests, gameplay or both.
 
 ## Release history
+
+[v0.8.2-rc.2 Controller & Performance Update](releases/v0.8.2-rc.2/RC2-Controller-Performance.md) · [v0.8.1-rc.2 Hotfix](releases/v0.8.1-rc.2/RC2-Hotfix.md)
 
 [RC2 release notes](../RELEASE-NOTES.md) · [Local VS input timing and frame pacing](../README.md#local-vs-input-timing-and-frame-pacing)
 

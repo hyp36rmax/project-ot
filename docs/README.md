@@ -4,6 +4,8 @@
 
 [Downloads & Releases](https://github.com/hyp36rmax/project-ot/releases) · [RC2 release notes](../RELEASE-NOTES.md) · [Verify your package](packages.md) · [Runtime source](../README.md#runtime-source--licensing)
 
+[v0.8.2-rc.2 release notes](releases/v0.8.2-rc.2/RC2-Controller-Performance.md) · [Traditional Gamepad customization](controllers.md#traditional-gamepad)
+
 ## Set up PROJECT OT
 
 1. [Getting Started](getting-started.md): Check Windows requirements, add your game files and launch PROJECT OT.

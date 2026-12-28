@@ -16,7 +16,7 @@ PROJECT OT uses your installed .NET Runtime. No SDK required.
 ## Set up a clean installation
 
 1. Compare the archive hash with [the package checksums](packages.md).
-2. Extract `ProjectOT-v0.8.1-rc.2-Windows-x64.zip` to a folder you can write to. Keep the folder structure intact.
+2. Extract `ProjectOT-v0.8.2-rc.2-Windows-x64.zip` to a folder you can write to. Keep the folder structure intact.
 3. Place your compatible game and BIOS archives beside the existing configuration folder as shown below.
 4. Start `ProjectOT.exe`. The launcher prepares local resources from the game archive. Keep the generated files on that installation.
 5. Hold Start to claim your controller, release it and follow the confirmation prompt. Check the controller profile before playing. [Controller guide](controllers.md)

@@ -11,9 +11,9 @@ PROJECT OT pairs original SEGA NAOMI gameplay with modern controllers, expanded 
 
 Built around the original arcade release, the goal is to make *Oratorio Tangram* more accessible without changing what made it special.
 
-## RC2 Hotfix · `v0.8.1-rc.2` · Windows x64
+## RC2 Controller & Performance Update · `v0.8.2-rc.2` · Windows x64
 
-[Hotfix release notes](docs/releases/v0.8.1-rc.2/RC2-Hotfix.md) · [Original RC2 release notes and performance results](RELEASE-NOTES.md) · [RC2 setup](#installation) · [Package versions and checksums](docs/packages.md)
+[Controller & Performance release notes](docs/releases/v0.8.2-rc.2/RC2-Controller-Performance.md) · [Hotfix release notes](docs/releases/v0.8.1-rc.2/RC2-Hotfix.md) · [Original RC2 release notes and performance results](RELEASE-NOTES.md) · [RC2 setup](#installation) · [Package versions and checksums](docs/packages.md)
 
 | RC2 highlights | What you can do |
 |---|---|
@@ -49,7 +49,7 @@ Windows x64 PC, compatible gamepad or Twin-Sticks, and your legally obtained *Vi
 
 ### Installation
 
-1. Open [RC2 on GitHub](https://github.com/hyp36rmax/project-ot/releases/tag/v0.8.1-rc.2). Under **Assets**, choose `ProjectOT-v0.8.1-rc.2-Windows-x64.zip`.
+1. Open [RC2 on GitHub](https://github.com/hyp36rmax/project-ot/releases/tag/v0.8.2-rc.2). Under **Assets**, choose `ProjectOT-v0.8.2-rc.2-Windows-x64.zip`.
 2. Extract into a new writable folder. Keep your earlier installation until you’ve checked saves and settings.
 3. Place your compatible `vonot.zip` and `naomi.zip` in `data/`. Leave both compressed.
 4. Launch `ProjectOT.exe`. First launch prepares arena resources locally.
